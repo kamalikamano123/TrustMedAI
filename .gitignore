@@ -1,0 +1,93 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Virtual Environment
+# ==========================
+.venv/
+venv/
+env/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Python Cache
+# ==========================
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+
+# # ==========================
+# # Frontend
+# # ==========================
+# node_modules/
+# dist/
+# build/
+
+# ==========================
+# Training Checkpoints
+# ==========================
+models/bert_base/
+checkpoint-*/
+
+# Ignore training files
+*.pt
+*.pth
+*.ckpt
+
+# Ignore optimizer states
+optimizer.pt
+scheduler.pt
+trainer_state.json
+rng_state.pth
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Reports
+# ==========================
+reports/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+
+# ==========================
+# IMPORTANT
+# ==========================
+# Do NOT ignore:
+# models/final_biobert/model.safetensors
+# config.json
+# tokenizer.json
+# tokenizer_config.json
+# training_args.bin

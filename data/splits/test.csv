@@ -1,0 +1,107 @@
+output_text,input_text,label
+allergy,"I have a runny nose, sneezing, watery eyes, and a cough. My head hurts too.",0
+drug reaction,"I'm not interested in sex anymore, and it's hard for me to get aroused. I also have brain fog and feel confused a lot.",8
+urinary tract infection,"I've been having to pee a lot, and it hurts. I've also been peeing blood. What should I do?",20
+bronchial asthma,I've been having trouble breathing and I've been coughing up a lot of mucus. I've also been feeling really tired.,2
+hypertension,"I have been feeling dizzy and lightheaded, and I have also had trouble keeping my balance. I have also had a headache that has not gone away.",11
+psoriasis,"I have red and inflamed skin around my mouth, nose, and eyes. It is often itchy and uncomfortable. Recently, it has gotten very painful.",18
+dengue,I have a high fever and a severe headache. My body aches and I feel chills every night. I also have a pain behind my eyes.,6
+urinary tract infection,I have been getting blood in my pee. Sometimes I get nauseous while peeing. This often almost coincides with me having a high temperature. I also feel like I have to pee all the time.,20
+diabetes,"I've been feeling really tired lately, and I've been having trouble losing weight. I've also been feeling really thirsty, and I've been going to the bathroom a lot more than usual.",7
+drug reaction,"I have a rash on my back and chest, and my entire body itches. My skin may be dry and flaky at times, which frequently leaves marks on my body.",8
+malaria,"I have a high fever, chills, and severe itching. I have a headache and I'm also sweating a lot. I've been feeling nauseous and my muscles are aching.",14
+pneumonia,"I've been feeling really run down and achy, and I can't stop coughing. It hurts in my chest when I do, and my heart feels like it's racing. I've been coughing up a lot of gross, brown mucus.",17
+bronchial asthma,"I've been having a fever, a cough, and shortness of breath. I've also been coughing up a lot of thick, sticky saliva. I'm feeling really tired and worn out.",2
+impetigo,I have a rash around my nose and lips that is red and painful. It has some yellow fluid coming out of it.,12
+peptic ulcer disease,"I have a burning feeling in my stomach. It's worse when I eat or drink. I also get heartburn, indigestion, and nausea.",16
+malaria,"I'm experiencing a high fever, chills, nausea, and severe itching. I also have a headache and have been sweating a lot. I've also been experiencing muscle aches.",14
+typhoid,I have a terrible pain in my stomach and I feel really sick. I'm also running a fever. I'm worried that I might have typhoid.,19
+malaria,"I've been really itchy all over my body, and I've been getting chills and vomiting. My fever is really high, and I've been sweating a lot. I also have a headache, and I feel nauseous. My muscles are really sore.",14
+diabetes,"I have trouble breathing, especially when I'm outside. I start to feel hot and sweaty. I also get urinary tract infections and yeast infections a lot.",7
+bronchial asthma,"I've been having trouble breathing, a cough that won't go away, and I'm exhausted. I've been coughing up a lot of thick, mucusy stuff and I have a fever. I'm just so tired from all of this.",2
+drug reaction,"I have a rash on my back and chest, and my skin is itchy. Sometimes my skin is dry and flaky, which often results in body stains.",8
+diabetes,I have a chronic dry cough. I have palpitations and my infections don't seem to be getting better. I also have a sore throat that comes and goes.,7
+arthritis,My neck is weak and stiff. My joints are enlarged and it is hard for me to walk without feeling stiff. Walking is also excruciatingly uncomfortable.,1
+typhoid,I have been having a high fever for the past few days. It is especially bad at night. I also have a mild headache and have been constipated and having diarrhea.,19
+cervical spondylosis,"I've been having a lot of back pain, and it's been radiating down my arms and legs. I've also been having trouble staying balanced and experiencing dizziness. My neck hurts, too.",3
+hypertension,"I've been having headaches, chest pain, and lightheadedness. It's been hard to concentrate at work.",11
+bronchial asthma,I've been having trouble breathing for a few weeks now. It's especially bad when I try to exercise or when I'm around smoke or other irritants. I also have a persistent cough and I'm always tired.,2
+arthritis,My neck has been very tight and my muscles have felt quite weak recently. It's tough for me to move around without getting stiff because of my swollen joints. Walking has also been very uncomfortable.,1
+allergy,I'm always exhausted and I feel like I have a tickle in my throat. My skin is dry and my eyes sometimes swell up.,0
+peptic ulcer disease,"I have pain in my stomach after eating certain foods, like hot or acidic food. I also have loose stools sometimes. Bending over or lying down makes my stomach feel worse.",16
+jaundice,I have been feeling very sick. I have been vomiting and have a high fever. My skin has turned yellow and my urine is dark. I have also been experiencing abdominal pain.,13
+common cold,"I've been feeling really sick lately. My nose is running like crazy, and I can't stop sneezing. I'm also exhausted and have a fever.",5
+fungal infection,I have a rash all over my body that is really itchy. I also have some bumps that are firm and some patches that are a different color than the rest of my skin.,9
+peptic ulcer disease,"I have a constant hunger and I eat a lot. My stomach hurts and cramps sometimes. I have gas and bloating after I eat, and it hurts a lot.",16
+allergy,"I have a sore throat and a lot of sneezing. There are times when the skin around my eyes and my lips swell. I find that once I start, I just cannot stop.",0
+gastroesophageal reflux disease,"I have a lot of heartburn, especially after eating spicy or fatty foods. My chest pain is worse when I hunch over or lie down.",10
+pneumonia,"I have a really high fever, and I can't breathe well. My heart is racing, I'm sweating, and I feel cold and tired. I'm also about to cough up some brown phlegm.",17
+fungal infection,I have a rash on my arms and legs that is itchy and red. There are also some weird looking spots on my skin. Sometimes the bumps feel kind of hard.,9
+gastroesophageal reflux disease,"I have a burning sensation in my chest and throat, and I often feel like I have to clear my throat. I also have a bad taste in my mouth and my breath smells bad.",10
+impetigo,I have been feeling really tired and I have a fever. I have a rash on my face and it is very itchy. I can't sleep because of the rash.,12
+pneumonia,"I'm having trouble breathing. I'm sweating and my heart is racing. My chest hurts and I'm coughing up dark, stringy mucus.",17
+chicken pox,I have a rash all over my body. It's really itchy and uncomfortable. I'm also feeling really tired and exhausted.,4
+cervical spondylosis,"I've been having pain in my neck, arms, and legs. I've also been having trouble staying balanced and without getting woozy.",3
+allergy,"I have asthma, which causes wheezing and breathing problems. I also get headaches and fevers a lot. I'm always tired.",0
+hypertension,"I've been feeling dizzy and lightheaded, and I've been having problems keeping my balance. I've also noticed that my concentration and focus have been slipping.",11
+chicken pox,"I have a lot of red spots all over my body. They are itchy and I have a fever, headache, and feel exhausted.",4
+dengue,I have been experiencing muscle pain that makes it difficult for me to move around. I have lost my apetite and feel vomiting. My legs and back pain a lot. I have been feeling very weak and tired.,6
+migraine,"I've been having eyesight problems, increased appetite, a sore neck, melancholy, irritability, and regular headaches, as well as acid reflux, indigestion, and frequent dizziness. These symptoms have made my regular activities more difficult and have caused me a great deal of distress.",15
+psoriasis,I have a skin rash that gets worse in the winter when the air is dry. I have to moisturize more regularly and use humidifiers to keep my skin moisturized. I also have joint pain.,18
+hypertension,"I've been having a headache and chest pain for a few days, but today I've also been feeling dizzy and unsteady on my feet.",11
+dengue,"I have rashes all over my body. I also have a high fever, chills, headache, body aches, and pain behind my eyes.",6
+malaria,"I've been feeling really sick. I have a high fever, chills, vomiting, and severe itching. I also have a headache, excessive sweating, nausea, and muscle aches.",14
+typhoid,I've had severe stomach pain and constipation for the last few days. I also get a headache and chills every night.,19
+impetigo,I have a rash on my nose that started out small but has gotten bigger and is now red and oozing. It hurts and I think it might be an infection.,12
+chicken pox,"I have a fever, headache, and I can't eat. I feel like throwing up. I also have some red spots on my arms.",4
+diabetes,"I have trouble breathing, especially when I exercise. I sweat and get flushed for no reason. I get yeast infections and urinary tract infections a lot.",7
+varicose veins,I have been feeling a lot of pain in my legs lately. It feels like a cramp and it is worse when I stand or walk for a long time.,21
+malaria,"I have a fever, vomiting, chills, and severe itching. I've also been sweating a lot and have a headache. I've also been feeling nauseous and my muscles ache.",14
+arthritis,My neck muscles have been tight and weak lately. I've also been having trouble running and walking because my joints are stiff.,1
+gastroesophageal reflux disease,"I have heartburn and indigestion. I vomit everything I eat. Food gets stuck in my throat, making it difficult for me to swallow. I have a pain in my upper abdomen.",10
+fungal infection,"I've been feeling really itchy lately, and I have these rashy blotches all over my skin. There are also some areas that are darker than the rest of my skin, and I have some painful lumps.",9
+common cold,I've been feeling really sick. I have a runny nose and a lot of congestion. I've been coughing a lot and I have a lot of chest pain. My fever is really high and I've been feeling really achy.,5
+migraine,"I have been having headaches for a while now. They are very painful and make me feel sick. I also have nausea, vomiting, and sensitivity to light and sound.",15
+psoriasis,I have been having rashes on my skin. The rash is itchy and bleeds when I scratch it. I have also noticed small dents in my nails.,18
+drug reaction,I have a rash on my chest and back and it itches. I also have dry skin that sometimes flakes and leaves marks on my body.,8
+psoriasis,I have a rash that is itchy and painful. My nails have little dents in them. I also have skin peeling in different parts of my body.,18
+fungal infection,"I've been itching a lot recently, and my skin is covered in rashy patches. There are also some areas where my skin doesn't look like its normal color, and I've had some painful lumps.",9
+migraine,"I have been having headaches for a while now. They are very painful and last for a long time. I also get nausea, vomiting, and sensitivity to light and sound.",15
+dengue,I have been having a really bad headache that is behind my eyes. I also have no appetite and feel really cold at night.,6
+allergy,I have a stuffy nose and a blocked nose. I also have stiffness and chest pain at night. I can't taste or smell anything.,0
+cervical spondylosis,"I have been having back pain, a productive cough, and muscle weakness. I also have dizziness and uneven balance, and my neck hurts.",3
+psoriasis,"I have dry, scaly patches of skin on my knees, elbows, and scalp. These patches are often itchy and sometimes painful.",18
+varicose veins,I have been having cramps in my calves when I walk or stand for long periods of time. I have also noticed bruise marks on my calves. I feel tired very soon.,21
+jaundice,"I've been feeling really itchy all over, and I've been throwing up. I'm also really tired, and I've lost a lot of weight. My skin and my pee are both yellow, and my stomach hurts.",13
+impetigo,I have a fever and feel weak. I have sores on my face that are itchy and painful. They leak a yellow ooze.,12
+common cold,I'm tired and my neck feels swollen. My eyes are bloodshot and my throat is scratchy. My nose is stuffed up and my face feels like it's under pressure. I can't smell anything and my chest hurts.,5
+pneumonia,"I've been coughing a lot recently, and it hurts when I breathe deeply. I'm also feeling really cold and tired, and my heart is beating really fast. When I cough, I sometimes cough up phlegm that's a little bloody.",17
+urinary tract infection,"I have to constantly go to the bathroom to pee, but I can't seem to empty my bladder. I get these very strong and uncontrollable urges to pee and sometimes my pee is dark or bloody.",20
+varicose veins,I have pain in my legs that is worse when I stand or walk for long periods of time. I also have cramps and can't run for long periods of time.,21
+common cold,I've been feeling really tired and sick. I've had a bad cough and sore throat. I've been shivering and have a fever. I just feel really run down.,5
+typhoid,I have been having constipation and stomach ache for a few days now. It is really uncomfortable and it is starting to affect my everyday life.,19
+gastroesophageal reflux disease,"I have heartburn and indigestion. I frequently vomit everything I eat, and I have trouble swallowing food because it gets caught in my throat. My upper abdomen is bothering me.",10
+gastroesophageal reflux disease,I have a lot of heartburn and acid reflux. I also have a sore throat and bad breath. I throw up a lot.,10
+diabetes,"I have a lot of rashes and skin irritations, especially in the crevices of my skin. My skin bruises and cuts also take a long time to heal.",7
+common cold,I've been coughing a lot and having trouble breathing. My throat hurts and I feel like I have a lot of phlegm in my chest. My nose has been running a lot and I feel really stuffy.,5
+chicken pox,I have a bunch of little red bumps all over my body. They're itchy and uncomfortable. I also have a fever and a headache.,4
+pneumonia,I'm having trouble breathing and I feel really uncomfortable. I'm sweating a lot and my throat is full of phlegm. My chest hurts and my heart is racing. The mucus I'm coughing up is brown.,17
+hypertension,I was in the middle of a workout when I suddenly felt lightheaded and dizzy. I also had a headache and chest pain. I've been having trouble balancing myself since then.,11
+migraine,"I have been experiencing headaches, blurred and distorted vision, and excessive hunger. These symptoms have been affecting my daily life and causing me discomfort.",15
+urinary tract infection,"I have a fever and my stomach hurts. I have to pee all the time, and it hurts when I do. The pain is always there, and it gets worse at night. My pee smells bad.",20
+varicose veins,I have a bruise on my leg and the skin around the veins is dry and flaky. My legs have started to swell.,21
+cervical spondylosis,I have been having back pain for a while now. It's been getting worse lately. I also have a cough that won't go away. I've been feeling weak in my arms and legs. My neck hurts and I've been feeling dizzy and off balance.,3
+jaundice,I've been feeling really sick. I've been throwing up and I'm itchy. I've also lost a lot of weight and I'm exhausted. My skin has turned yellow and my fever is high. I also have stomach ache and my urine is dark.,13
+arthritis,I've been experiencing stiffness and weakness in my neck muscles recently. I've also been having trouble running and walking because of the stiffness in my joints.,1
+arthritis,I've been feeling really weak in my muscles lately and my neck has been really stiff. It's been hard for me to move around because my joints are swollen and it hurts to walk.,1
+cervical spondylosis,"I've been having back pain, a dry cough, and weakness in my arms and legs. I've also been feeling dizzy and unsteady on my feet, and my neck hurts.",3
+fungal infection,I have a rash all over my body. It is itchy and red. There are some patches that are a different color than the rest of my skin. I also have some pimples that look like little balls.,9
+chicken pox,"I've been feeling really itchy all over my body, and I have a rash that's red and inflamed.",4
+bronchial asthma,"I've been having trouble breathing, and I've been coughing a lot. I've been coughing up a lot of thick, mucoid sputum and have a high fever.",2
+varicose veins,"I have a rash on my legs that is causing a lot of discomforts. It seems there is a cramp and I can see prominent veins on the calf. Also, I have been feeling very tired and fatigued in the past couple of days.",21
+jaundice,"I've been losing weight, feeling really tired, and throwing up a lot. My skin has turned yellow, and I have a fever. My urine is dark, and I've been having stomach pain.",13
+dengue,I've been shivering and shivering and I feel cold. My fever is really high. I have rashes on my arms and red patches on my neck.,6
+urinary tract infection,"I have pain in my abdomen, and often get feverish. I have sudden and strong urges to pee. The pain is almost constant, and often increases at night time. My pee almost always has a foul smell. I also feel like I'm not emptying my bladder completely.",20
+drug reaction,I have been experiencing changes in my menstrual cycle and unexpected vaginal discharge. I also have been feeling agitated and moody.,8
+impetigo,I have a rash on my nose that is red and itchy. It feels like it is burning. I think it might be an infection.,12
+peptic ulcer disease,I have a lot of stomach pain and I have to take antacids to relieve it. I also have a lot of heartburn. I have lost a lot of weight and I find it hard to gain weight.,16

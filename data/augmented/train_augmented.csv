@@ -1,0 +1,849 @@
+input_text,output_text,label
+"I have significant neck stiffness, accompanied by muscle weakness, swollen joints, and stiffness that occurs when I move, making activities like walking uncomfortable.",arthritis,1
+"I've been experiencing severe illness, characterized by a high fever, chills, and a headache, accompanied by frequent vomiting and excessive sweating, along with intense itching and muscle pain.",malaria,14
+"I have been experiencing muscle aches, sweating excessively, nausea, chills, a headache, and a high fever.",malaria,14
+"I've been experiencing intense itchiness recently, accompanied by rashy spots scattered across my skin, along with patches of discoloration and hard bumps in certain areas, which have been persistent and I would like to have them examined.",fungal infection,9
+"I constantly experience a sour taste in my mouth, regardless of my diet, and I frequently suffer from hiccups and a sensation of having a lump in my throat.",gastroesophageal reflux disease,10
+"I experience skin rashes that periodically peel, increasing my risk of infection, and I also have hand tremors and shaky hands.",drug reaction,8
+"I'm experiencing a severe backache, frequent coughing, weakness in my arms and legs, difficulty with balance, and neck pain.",cervical spondylosis,3
+"I've had severe rashes and significant skin peeling on my arms, legs, and back, accompanied by painful joints.",psoriasis,18
+"I've experienced headaches, chest pains, and fainting spells on several occasions, and additionally, I've been having difficulty concentrating.",hypertension,11
+"For the past few days, I have been experiencing severe pain in my joints, persistent nausea that makes me feel like vomiting, and a mild headache that accompanies my overall feeling of being very unwell.",dengue,6
+"I am experiencing itchy and painful red patches with scales on my skin, primarily located on my knees, elbows, and arms, although they can also occur on my scalp and other areas of my body, accompanied by small indentations in my nails.",psoriasis,18
+"I constantly experience a sour taste in my mouth, regardless of my diet, and I frequently get hiccups, while also having a persistent knot-like sensation in my throat.",gastroesophageal reflux disease,10
+"I've been experiencing dizziness and lightheadedness, and I've had difficulty concentrating and maintaining my focus.",hypertension,11
+"I experience calf cramps when walking or standing for an extended period, and I have prominent veins visible on my legs.",varicose veins,21
+"I've been experiencing extreme fatigue, nausea, and intense itching, along with a fever, unintentional weight loss, and abdominal pain, and I've also noticed that my skin and urine have become yellowish in color.",jaundice,13
+"I've had a facial rash, particularly around my nose, for several days, and it's now beginning to extend down my arms and legs.",impetigo,12
+"Lately, I have been experiencing illness, characterized by a loss of appetite, substantial weight loss, and persistent abdominal pain, primarily localized to my stomach and intestinal area.",typhoid,19
+"I'm experiencing extreme fatigue and an inability to warm up, accompanied by a persistent cough that causes pain, a sore chest, and a rapid heartbeat, and I'm producing brownish-colored mucus when I cough.",pneumonia,17
+"I am experiencing a widespread red and itchy rash covering my entire body, accompanied by feelings of achiness and fatigue.",chicken pox,4
+"I'm experiencing frequent urination and have difficulty controlling my bladder, along with dizziness, confusion, and blurred vision.",diabetes,7
+"I'm experiencing difficulty with bowel movements and abdominal pain, and I had a fever the previous night.",typhoid,19
+"I am experiencing frequent sneezing and a severe cough, along with feelings of weakness and exhaustion, and I also have a high fever.",common cold,5
+"I am experiencing severe itching throughout my entire body, accompanied by persistent vomiting, extreme fatigue, significant weight loss, and a high fever, along with jaundice indicated by yellow skin and dark urine, and I am also suffering from abdominal pain.",jaundice,13
+"I've been experiencing significant respiratory distress, with difficulty breathing, a persistent and productive cough bringing up a large amount of phlegm, chest tightness, and overwhelming fatigue and weakness.",bronchial asthma,2
+"I've been experiencing frequent urination, accompanied by painful sensations, and occasionally notice blood in my urine, which also has a strong unpleasant odor.",urinary tract infection,20
+"I am experiencing facial rash and nasal sores, with the sores being red, painful, and discharging yellow fluid.",impetigo,12
+"I've been experiencing blurred vision that's progressively worsening, along with persistent fatigue and a general feeling of being exhausted, and occasionally I feel dizzy and lightheaded.",diabetes,7
+"I'm experiencing muscle weakness, neck stiffness, and swollen joints, which cause pain when I try to move.",arthritis,1
+"I experience heartburn and indigestion, and I often vomit all the food I consume, which makes swallowing difficult due to food getting stuck in my throat, and I also have discomfort in my upper abdominal area.",gastroesophageal reflux disease,10
+"I have crusted sores located around my nose that are painful to touch and were previously discharging a yellow-rust colored fluid, but the healing process has been prolonged.",impetigo,12
+"While commuting home from work, I abruptly experienced a headache, discomfort in my chest, and dizziness, and I have been struggling with concentration and focus issues, particularly when driving, ever since.",hypertension,11
+"I've been suffering from intense itching and redness on my skin, and additionally, my nails have become brittle with visible dents, which I've noticed over time and it's causing me concern that it might be an indication of a more severe issue.",psoriasis,18
+"I experience skin peeling due to recurring rashes, which also makes me more prone to illness, and I occasionally have shaky hands that tremble.",drug reaction,8
+"I experience severe heartburn and acid reflux, and often feel nauseous after eating, which occasionally results in vomiting.",gastroesophageal reflux disease,10
+"I'm experiencing fatigue, a fever, and difficulty breathing through both my nose and mouth, accompanied by a persistent cough that produces mucus.",bronchial asthma,2
+"I experience breathing difficulties during physical activity, I also perspire excessively and tend to feel overheated quickly, and I frequently suffer from recurrent yeast infections.",diabetes,7
+"I experience stomach cramps, nausea, and diarrhea, along with a swollen throat and breathing difficulties, and at night, I occasionally suffer from chest pain and nausea.",allergy,0
+"I constantly feel fatigued, have a persistent bad taste in my mouth, and experience throat itchiness, while my muscles are warm, painful, and occasionally my entire body undergoes severe cramping.",allergy,0
+"I constantly feel exhausted, and I have a persistent bad taste in my mouth, accompanied by a throbbing itch in my throat, and my muscles are burning and aching, with occasional cramps occurring throughout my entire body.",allergy,0
+"I've been experiencing a fever that has been present for several days and is increasingly worsening, accompanied by a severe stomach ache and constipation.",typhoid,19
+"I experience intermittent stomach burning that worsens with eating and reclining, accompanied by heartburn and indigestion.",peptic ulcer disease,16
+"I've been experiencing severe fatigue and illness, along with a fever, significant weight loss, and jaundice, which has caused my skin and urine to turn yellow, and I've also been suffering from abdominal pain.",jaundice,13
+"I'm experiencing a widespread rash across my entire body, which is extremely itchy, accompanied by patches of discoloration, as well as the presence of lumps and acne-like lesions that resemble knots.",fungal infection,9
+"I'm experiencing significant joint pain and neck tension, which causes stiffness when I try to move, making it particularly painful to walk.",arthritis,1
+"I'm experiencing significant joint pain, which is making it difficult for me to be mobile, and I'm also feeling extremely fatigued and weak.",arthritis,1
+"I'm experiencing muscle weakness, stiffness in my neck, and swelling in my joints, which is making it difficult for me to move around and causing significant pain when I try to walk.",arthritis,1
+"I experience severe leg pain when standing or walking for an extended period, and I get cramps during physical activities, additionally, I have noticeable bruise marks on my legs.",varicose veins,21
+"I am experiencing a non-healing facial rash, despite attempting various medications with limited relief, and I also have painful small sores located near my nose that are causing significant discomfort.",impetigo,12
+"I have had a headache throughout the day, accompanied by nausea, and I am experiencing difficulty concentrating and staying focused while trying to work.",hypertension,11
+"When I have a fever, I experience severe nausea and lightheadedness, accompanied by a rapid heartbeat, disorganized thinking, and a hazy sensation, making me feel extremely unwell.",drug reaction,8
+"I'm experiencing a severe cold, characterized by a congested nose, red and watery eyes, and difficulty breathing, along with chest pain and muscle soreness, and I've also lost my sense of smell.",common cold,5
+"I constantly experience a sour taste in my mouth, regardless of my diet, and I frequently get hiccups, along with a persistent sensation of having a lump in my throat.",gastroesophageal reflux disease,10
+"Lately, I have been experiencing dizziness and disorientation, along with a decrease in my libido, and I am having difficulty concentrating and thinking clearly.",drug reaction,8
+"I am experiencing nasal congestion with both a stuffy and blocked nose, along with intermittent chest pain and stiffness that occurs at night, and I have also lost my sense of taste and smell.",allergy,0
+"I am experiencing neck pain, back pain, and limb weakness, along with a productive cough, and I have been having concerns about my balance and dizziness.",cervical spondylosis,3
+"I've been experiencing severe discomfort, characterized by a headache, excessive sweating, nausea, muscle pain, intense itching, chills, and a high fever, leaving me feeling extremely unwell.",malaria,14
+"I occasionally have hematuria and nausea, and at night I experience nocturnal heat, accompanied by foul-smelling urine.",urinary tract infection,20
+"For the past few days, I have been experiencing vomiting, stomach cramps, dizziness, weakness, and a pain located behind my eyes.",dengue,6
+"I've been experiencing severe stomach pain and diarrhea, accompanied by a fever and a headache, making the past few days very uncomfortable.",typhoid,19
+"I've been experiencing muscle weakness, back pain, and neck pain, along with feelings of dizziness and lightheadedness.",cervical spondylosis,3
+"I experience a sour taste in my mouth, frequent burping and belching, and a sensation of fullness or pressure in my upper abdominal area.",peptic ulcer disease,16
+"I am experiencing a skin rash consisting of fluid-filled blisters that are causing me pain, and I also have a fever.",impetigo,12
+"I experience severe heartburn and acid reflux, and after eating, I frequently feel nauseous and vomit.",gastroesophageal reflux disease,10
+"I experience a frequent need to urinate, however, only a small amount of urine is released each time, accompanied by severe abdominal pain and an intense urge to urinate.",urinary tract infection,20
+"I am experiencing a constant pressure headache in my forehead, along with dizziness and chest pain.",hypertension,11
+"I have experienced significant weight gain, resulting in obesity, and noticed changes in my cravings and appetite, which may be related to the new antidepressant medication I recently started taking.",drug reaction,8
+"I'm experiencing stomach pain that's disrupting my sleep, and I've been feeling fatigued after bowel movements, along with a decreased appetite, and I'm consistently feeling anxious.",peptic ulcer disease,16
+"I've been experiencing a cough for several days, accompanied by extreme weakness and fatigue, a high fever, and increasingly difficult breathing, with a significant amount of mucus being coughed up.",bronchial asthma,2
+"When I have a fever, I experience a sensation of impending faintness, accompanied by a spinning sensation in my head, a rapid heartbeat, impaired cognitive function, and blurred vision.",drug reaction,8
+"I've been experiencing difficulty breathing and frequent coughing, accompanied by a fever and extreme fatigue, which has been causing me concern.",bronchial asthma,2
+"Lately, I've been experiencing illness with frequent sneezing and a runny nose, accompanied by a scratchy throat and overwhelming fatigue.",common cold,5
+"I am experiencing headaches, vision that is distorted, increased hunger, neck stiffness, feelings of depression, irritability, and disturbances with my vision.",migraine,15
+"For the past few days, I have had a high fever, accompanied by muscle pain and weakness, which has been severe enough to prevent me from working a full day.",dengue,6
+"I experience difficulty breathing, particularly during physical activity, and I'm also persistently sweaty and flushed, while additionally suffering from frequent yeast infections.",diabetes,7
+"I'm experiencing severe coughing and difficulty breathing, with a significant amount of mucus production, and I also have a high fever that has been persisting.",bronchial asthma,2
+"I've noticed unusual veins on my legs and I'm concerned about them, particularly given my current weight, which is higher than I'd like it to be.",varicose veins,21
+"I experience intermittent stomach pain with a burning sensation, accompanied by a decrease in appetite and energy levels, which leaves me frequently feeling extremely fatigued.",peptic ulcer disease,16
+"I'm experiencing migraines and headaches, along with muscle twitching and trembling, dizziness, and insomnia.",drug reaction,8
+"I've been experiencing severe itchiness, nausea, significant weight loss, and exhaustion, along with jaundice indicated by yellow skin, a fever, dark-colored urine, and persistent stomach pain.",jaundice,13
+"I've been experiencing extreme fatigue and illness, with a persistent runny nose and frequent sneezing, accompanied by a headache, complete loss of energy, a high fever, and an overwhelming sensation of heat.",common cold,5
+"I am experiencing painful cracks on the palms of my hands and the soles of my feet, which are bleeding, and the skin in these areas is also peeling.",psoriasis,18
+"I am experiencing a metallic taste, altered taste and smell sensations, along with aching joints and muscles.",drug reaction,8
+"I have been experiencing nausea, along with a loss of appetite, and I also feel unwell, with discomfort and pain affecting my back and muscles.",dengue,6
+"I have been experiencing neck pain, along with episodes of lightheadedness, and I am also having difficulty maintaining my balance while standing still.",cervical spondylosis,3
+"I experience severe heartburn and indigestion, which worsens after consuming spicy or fatty foods, and the discomfort intensifies when I lean forward or lie down.",gastroesophageal reflux disease,10
+"I've been experiencing severe stomach pain and heartburn, along with overwhelming fatigue and a complete loss of appetite.",peptic ulcer disease,16
+"For the past few days, I have been experiencing a worsening fever, accompanied by chills, intense itching of my skin, a headache, excessive sweating, and muscle soreness, leaving me feeling extremely unwell.",malaria,14
+"I'm experiencing extreme fatigue and weakness, my eyes are difficult to keep open, I have a fever, and I've lost my appetite, resulting in no desire to eat anything.",chicken pox,4
+"I have been having neck stiffness and joint swelling, which has made movement hard and walking difficult.",arthritis,1
+"I am experiencing a metallic taste, along with an altered sense of taste and smell, and I occasionally suffer from extremely severe joint and muscle pain.",drug reaction,8
+"I've had a persistent cough, accompanied by feelings of coldness and shivering, a congested nose, facial pressure, excessive phlegm production, and chest pain when coughing, along with a loss of smell and muscle aches.",common cold,5
+"I experience red, scaly, and itchy skin lesions that frequently appear on my genital area, as well as other areas of my body, and are occasionally accompanied by pain and discomfort.",psoriasis,18
+"I've been experiencing dizziness, fatigue, and itchiness, along with weight loss and a fever, for some time, and I've also noticed that my urine has become darker, my skin has taken on a yellow hue, and I'm suffering from abdominal pain.",jaundice,13
+"I've been experiencing excessive sweating and heat, accompanied by vomiting, chills, and severe itchiness of my skin, along with a headache, nausea, and body aches.",malaria,14
+"Lately, I've been experiencing worsening headaches, along with a sore neck, and I've been feeling anxious and irritated, while also having difficulty seeing things clearly.",migraine,15
+"I'm experiencing hair loss with increasing thinness, accompanied by a dry, itchy scalp with dandruff, and additionally, I have dry skin.",drug reaction,8
+"I experience difficulty swallowing, and despite eating only a little, I feel full, while also frequently suffering from heartburn, nausea, and a tingling sensation in my throat.",gastroesophageal reflux disease,10
+"I have been suffering from significant joint pain, particularly in my knees and hips, accompanied by substantial stiffness in my neck and shoulders, which has been hindering my ability to walk and perform daily activities that were previously pain-free.",arthritis,1
+"Lately, I have been experiencing a range of symptoms, including a fever, chills, severe itching, vomiting, and a headache, accompanied by excessive sweating, which has left me feeling extremely uncomfortable.",malaria,14
+"I'm experiencing a fever and chills, along with body-wide aches, and I've also noticed a decrease in my appetite, as well as the appearance of red spots on the back and neck of my body.",dengue,6
+"I've been experiencing increasingly frequent and severe cramps in my calf area, which is causing significant discomfort, and I've also noticed swelling in my legs, possibly related to my weight, leading me to worry about potential varicose veins.",varicose veins,21
+"For the past week, I have been experiencing a headache that initially presented as a dull ache but has progressed to a sharp pain, and it is also associated with stomach pains, constipation, and diarrhea.",typhoid,19
+"Lately, I've been experiencing difficulty eating, accompanied by a sore throat and a runny nose.",allergy,0
+"I am experiencing joint and back pain, along with nausea, extreme weakness, difficulty concentrating on work, and a general lack of motivation to do anything.",dengue,6
+"I'm experiencing severe illness, characterized by a fever, dizziness, and nausea, with a pounding headache and a rapid heartbeat, which is causing disorientation and blurred thinking, making everything appear unclear.",drug reaction,8
+"I have a red and inflamed rash around my nose, which has led to dry and flaky skin, and is also producing a yellow-colored fluid that is discharge from the sores.",impetigo,12
+"I am experiencing headaches, stomach acid, indigestion, blurred and distorted vision, increased hunger, a stiff neck, feelings of depression, irritability, and distorted vision frequently.",migraine,15
+"I experience annoying redness, itchiness, and occasional flaking of my skin, particularly on my cheeks and lips, which also swell, and these symptoms are often accompanied by headaches and runny eyes due to the swelling.",allergy,0
+"I am experiencing significant pain due to numerous varicose veins on my legs, which are also frequently affected by cramps.",varicose veins,21
+"I am experiencing a unilateral, throbbing headache, accompanied by nausea and lightheadedness.",migraine,15
+"I've experienced an increase in thirst, leading to increased water consumption and frequent urination, along with persistent dryness in my mouth and throat, and I've also been feeling extremely hungry, resulting in a significant increase in my food intake lately.",diabetes,7
+"I am experiencing both constipation and diarrhea, along with a decreased energy level and a loss of appetite.",peptic ulcer disease,16
+"For the past few days, I have been experiencing a runny nose, frequent sneezing, red and irritated eyes, a persistent cough, tightness in my chest, a complete loss of smell, and muscle aches.",common cold,5
+"I am experiencing headaches, blurred vision, and acid reflux, along with a stiff neck, symptoms of depression, feelings of impatience, and an increased appetite.",migraine,15
+"I am experiencing a widespread rash that covers my entire body, characterized by redness, itchiness, and discoloration with patches of uneven skin tone, accompanied by small lumps and pimples.",fungal infection,9
+"I have been struggling with difficulties seeing, increased hunger, neck pain, feelings of sadness, irritability, recurring headaches, stomach acid issues, digestion problems, and frequent severe migraines, which have been lasting for a while, severely impacting my daily life and causing significant discomfort.",migraine,15
+"I've been experiencing itchy, red, and bumpy spots on my skin that are discolored compared to the surrounding area, and some of these spots have formed small lumps.",fungal infection,9
+"I've been experiencing significant muscle weakness and my neck has been extremely stiff, while my joints are swollen, making it difficult to move and causing pain when I walk.",arthritis,1
+"I experience persistent hunger and appetite, and I occasionally suffer from abdominal cramps and spasms, accompanied by bloating and gas after eating, which leads to significant discomfort.",peptic ulcer disease,16
+"I've been experiencing severe illness, characterized by a high fever, chills, and intense itching, accompanied by vomiting, a headache, excessive sweating, nausea, and aching, persisting for an unspecified duration.",malaria,14
+"I have been experiencing severe muscle pain constantly for a few days, accompanied by a persistent ache, along with widespread red spots on my body and intense itching.",dengue,6
+"I've been experiencing significant discomfort in my neck, accompanied by pain, along with vertigo and balance issues, and I've also had a persistent cough, weakness in both my arms and legs, and severe pain in my back.",cervical spondylosis,3
+"I've recently developed neck muscle weakness and stiffness, and my joints have become swollen, resulting in significant stiffness when I try to move, and walking has become particularly painful.",arthritis,1
+"I have been experiencing a headache, chest pain, and dizziness with a sense of instability, along with overall feelings of being unwell, and difficulty concentrating.",hypertension,11
+"I have been experiencing headaches, blurred vision, and acid reflux, which have been persistent and severe enough to disrupt my daily activities.",migraine,15
+"For the past few days, I have been experiencing significant stomach pain, constipation, a decrease in appetite, and extreme weakness.",typhoid,19
+"I've been experiencing persistent bloating and discomfort, along with a decreased appetite and unintended weight loss, and occasionally I have episodes of vomiting with blood and passing dark, tarry stools.",peptic ulcer disease,16
+"I'm experiencing a fever, and my nose is sore due to painful red sores that are producing a yellow discharge and are causing me discomfort.",impetigo,12
+"For the past few weeks, I have been experiencing swelling in my legs, which is progressively worsening, causing discomfort when sitting for extended periods and difficulty fitting into my shoes.",varicose veins,21
+"I've been experiencing persistent fatigue and nausea, accompanied by weight loss and a fever, with additional symptoms including dark urine, jaundiced skin, and recurring abdominal pain.",jaundice,13
+"I'm experiencing difficulty urinating, accompanied by painful and bloody urination, a severe headache, and extremely foul-smelling urine, along with a lack of control over when I need to go, resulting in a strong sense of urgency.",urinary tract infection,20
+"I'm experiencing a fever, difficulty breathing, a rapid heartbeat, and excessive sweating, along with feelings of coldness, fatigue, and a persistent urge to cough up brown-colored phlegm.",pneumonia,17
+"I'm experiencing severe weakness, persistent stomach pain, and constipation, accompanied by frequent vomiting, which has made it impossible for me to consume food due to the intense abdominal discomfort.",typhoid,19
+"I've been experiencing extreme fatigue and weakness, my throat is sore, I have a severe cough, and I'm suffering from intense chills accompanied by a high fever.",common cold,5
+"I am experiencing hematuria, occasional nausea during urination, nocturnal fevers, and foul-smelling urine.",urinary tract infection,20
+"I've been experiencing a severe cough, difficulty breathing, and extreme fatigue, with a prolonged duration of producing large amounts of thick, mucus-like phlegm, accompanied by a fever, leaving me feeling extremely unwell.",bronchial asthma,2
+"Lately, I have been experiencing excessive thirst and hunger, and I often get extremely fatigued at times.",diabetes,7
+"I experience a persistent sore throat and morning voice scratchiness, accompanied by constant throat pain, frequent burping, and persistent bad breath.",gastroesophageal reflux disease,10
+"I experience difficulty swallowing and feel overly full after consuming only a small amount of food, accompanied by heartburn, nausea, and a tingling sensation in my throat.",gastroesophageal reflux disease,10
+"For the past few days, I have been experiencing severe illness, characterized by a fever, shortness of breath, and a persistent cough that produces a large amount of phlegm, accompanied by chest pain and a rapid heartbeat.",pneumonia,17
+"Recently, I have been experiencing severe illness, characterized by chills, a persistent cough, elevated body temperature, and significant respiratory distress, accompanied by excessive sweating and the production of thick, black phlegm.",pneumonia,17
+"I've been experiencing headaches and migraines, along with difficulty sleeping, muscle twitching, and tremors, and occasionally I feel lightheaded, which I suspect may be a side effect of my medication.",drug reaction,8
+"Lately, I have been experiencing severe symptoms, including intense itching, vomiting, and fatigue, as well as significant weight loss and a high fever, with additional issues of yellowish skin, dark urine, and persistent abdominal pain.",jaundice,13
+"For the past few days, I have been experiencing headaches and chest pain, and today my symptoms have also included dizziness and lightheadedness.",hypertension,11
+"I have been experiencing an increased need to urinate, with a higher-than-usual frequency, and my urine appears cloudy with a strong odor, accompanied by feelings of feverishness.",urinary tract infection,20
+"Lately, I've been experiencing extreme fatigue, difficulty breathing, a persistently runny nose, an abundance of mucus in my throat, and swollen lymph nodes.",common cold,5
+"I am experiencing a rash that initially appeared around my nose and is now spreading to other areas of my body, accompanied by nightly episodes of high fever.",impetigo,12
+"I have large, painful facial sores that are taking a long time to heal, becoming infected, and remaining despite my efforts to resolve them, causing significant discomfort when touched.",impetigo,12
+"I'm experiencing a facial rash, with small, painful sores around my nose that are discharging a yellowish fluid, causing significant discomfort.",impetigo,12
+"I'm experiencing fatigue and a low-grade evening fever, accompanied by numerous tiny red spots scattered across my entire body.",chicken pox,4
+"I am experiencing significant pain in my lymph nodes, and I have widespread rashes covering my body, which are severely disrupting my sleep at night.",chicken pox,4
+"I am suffering from severe pain in my joints, which has rendered me immobile, and additionally, I have been experiencing a loss of appetite and overall weakness.",dengue,6
+"I am experiencing widespread red blotches across my body, which are accompanied by itchiness, and I also have patches of discoloration with varying skin tones, along with bumps on my skin.",fungal infection,9
+"I'm experiencing weakness, fatigue, a fever, a headache, and swollen lymph nodes, which are making it difficult for me to concentrate.",chicken pox,4
+"I experience a constant sour taste in my mouth, regardless of my diet, accompanied by a persistent lump sensation in my throat and frequent episodes of hiccups.",gastroesophageal reflux disease,10
+"I've had a headache that has been present throughout the day and is increasing in severity, accompanied by chest pain and dizziness, and I'm experiencing difficulty concentrating and maintaining focus.",hypertension,11
+"I constantly experience a stuffed and congested nose, along with red and itchy eyes, and I'm feeling unwell and fatigued, with a persistent cough that brings up mucus, accompanied by a scratchy and irritated throat, and swollen lymph nodes in my neck.",common cold,5
+"I have been experiencing significant pain in my back, neck, and limbs, accompanied by frequent coughing, dizziness, and a sensation of being off balance.",cervical spondylosis,3
+"I've been experiencing dizziness and anxiety, and my ability to concentrate has been impaired.",hypertension,11
+"For the past few days, I have been experiencing a high fever, exhaustion, chills, and sweating, accompanied by shortness of breath, a persistent cough that produces a large amount of sputum.",pneumonia,17
+"I've been experiencing itchiness lately, with rashy areas scattered across my body, accompanied by discolored skin patches and firm lumps in certain regions.",fungal infection,9
+"I am experiencing a mild fever, constant headaches, and lower back pain, along with frequent and urgent urination, which is also accompanied by blood in my urine.",urinary tract infection,20
+"For the past few days, I have been experiencing severe pain in my joints, accompanied by vomiting and a fever, and despite taking medication to reduce the fever, it has not been effective.",dengue,6
+"I have been experiencing weight loss, nausea, yellow skin discoloration, a fever, dark-colored urine, and stomach pain.",jaundice,13
+"I am experiencing discomfort due to varicose veins on my legs, which are swollen, protruding from my skin, and causing significant unease.",varicose veins,21
+"I have a grayish, powder-like substance on the skin of my back and elbows, my nails are somewhat indented, and I am feeling intense pain in my joints.",psoriasis,18
+"I experience a burning feeling in my stomach, which I can only alleviate with antacids, and I've also been struggling with weight loss, finding it difficult to regain the weight I've lost.",peptic ulcer disease,16
+"I've been experiencing a persistent cough, along with difficulty breathing, accompanied by a fever, and overall feelings of weakness and fatigue.",bronchial asthma,2
+"I am experiencing painful and noticeable varicose veins on my legs, which are swollen and visibly bulging beneath my skin.",varicose veins,21
+"I experience nail abnormalities, including tiny indentations, which are frequently accompanied by inflammation and tenderness, and I also have mild skin eruptions on my arms.",psoriasis,18
+"I experience a burning feeling in my chest and throat, frequently accompanied by the need to clear my throat, and I also have halitosis and a foul taste in my mouth.",gastroesophageal reflux disease,10
+"I've been experiencing stools with blood in them for some time, which has left me feeling weak, leading me to suspect that I might have anaemia.",peptic ulcer disease,16
+"I'm experiencing widespread tremors and shakiness, along with fatigue, and I've noticed a complete loss of taste and smell. Additionally, I sometimes have episodes of heart palpitations or an accelerated heartbeat.",diabetes,7
+"I've been experiencing significant respiratory distress, characterized by difficulty breathing and a persistent, productive cough with excessive phlegm production, accompanied by overwhelming fatigue, weakness, chills, and a fever, with additional symptoms including sharp chest pain and a rapid heartbeat.",pneumonia,17
+"I'm experiencing a fever, severe pain at the back of my eyeballs, back pain, and rashes on my arms and in my armpits, which is causing me concern about my overall health.",dengue,6
+"I'm experiencing difficulty breathing and becoming short of breath easily, with swelling in my face and chest, painful eyes, and a persistent dry cough that is harsh and hacking.",allergy,0
+"I'm experiencing severe fatigue, nausea, and itching, along with a high fever and significant weight loss, and I've also noticed that my urine is dark black in color, I have a yellow-colored rash, and I'm suffering from stomach pain.",jaundice,13
+"I've been experiencing significant weakness and my neck has become extremely stiff, while swollen joints have made it difficult to move and walking has become uncomfortable.",arthritis,1
+"I'm experiencing severe pain in my back, arms, and legs, along with a high fever and chills that occur nightly, loss of appetite, a peculiar sensation of pain behind my eyes, and I've become unable to perform any physical activities.",dengue,6
+"I am experiencing a rash on my arms and neck that is painful and bleeds upon scratching, accompanied by the presence of small dents in my fingernails.",psoriasis,18
+"I'm coming down with a cold, experiencing exhaustion, a swollen neck, a scratchy throat, burning red eyes, a severely clogged nose, facial pressure, chest pain, and a complete loss of smell.",common cold,5
+"I'm experiencing widespread red, itchy bumps, particularly severe on my arms and legs, along with a headache, fever, loss of appetite, and a lack of desire to eat.",chicken pox,4
+"I've experienced irregularities in my menstrual cycle, accompanied by unusual vaginal discharge, and over the past period, I've noticed increased moodiness and agitation.",drug reaction,8
+"I've been experiencing extreme fatigue and illness, with a severely sore throat, frequent coughing, a heavily congested nose, and significant sinus pressure, leaving me feeling utterly miserable and completely exhausted.",common cold,5
+"For the past few days, I have been experiencing severe abdominal pain, constipation, and nightly episodes of fever, chills, and headaches, which are causing me significant discomfort.",typhoid,19
+"I've been experiencing difficulties with balance, suffering from chest pains, headaches, and widespread body pains, while also struggling with concentration.",hypertension,11
+"I have been experiencing a period of illness, characterized by a headache, chest pain, and feelings of instability with balance problems, along with difficulty concentrating.",hypertension,11
+"For the past few days, I have been experiencing swollen and tender sores on my face and nose area, accompanied by a burning sensation, redness, and feverish feelings, as well as a headache.",impetigo,12
+"I experience difficulty breathing and become breathless, accompanied by a dry, hacking cough, itchy eyes, facial and bodily swelling, a runny nose, and frequent sneezing.",allergy,0
+"For the past few days, I have been experiencing diarrhea that is extremely watery and has a foul odor, accompanied by a severe headache and a strong sensation of nausea that makes me feel like I am going to vomit.",typhoid,19
+"After eating, I experience nausea to the point of feeling like I might vomit, accompanied by severe abdominal pain and extremely bad acid reflux.",gastroesophageal reflux disease,10
+"I've been experiencing breathing difficulties recently, accompanied by a persistent dry cough that produces a significant amount of mucus, along with a fever, and I'm feeling extremely weak and tired.",bronchial asthma,2
+"I have been experiencing skin issues recently, characterized by red, scaly patches that are causing itchiness and pain.",psoriasis,18
+"I'm constantly feeling tired, and I've been experiencing a tingling sensation in my throat, along with dry and flaky skin, and occasionally my eyes become puffy while my face also swells up.",allergy,0
+"I experience constant thirst and frequent urination, along with overwhelming fatigue, recurring disorientation, and significantly impaired vision.",diabetes,7
+"I am experiencing numerous small, red, itchy spots across my face and neck, which are causing significant discomfort throughout the day.",chicken pox,4
+"I've been experiencing episodes of coughing, pain in my back, and a feeling of weakness in both my arms and legs, along with pain in my neck and bouts of dizziness.",cervical spondylosis,3
+"I've been experiencing persistent itching and rashes on my skin, accompanied by discolored skin patches and occasional small bumps resembling nodules.",fungal infection,9
+"I've recently been experiencing itching and rashy patches all over my skin, along with discolored areas and painful bumps in certain regions.",fungal infection,9
+"I have been experiencing a fever, chills, and nausea, accompanied by excessive sweating, a headache, muscle soreness, and intense itching that has been causing me to scratch frequently.",malaria,14
+"I'm experiencing significant joint pain, which is making it extremely difficult for me to walk, and I've also noticed a loss of appetite, accompanied by feelings of weakness and nausea.",dengue,6
+"I'm experiencing sleep disturbances due to a rash that is both itchy and painful, and I've also noticed that my nails are inflamed and have developed small dents, which I find alarming.",psoriasis,18
+"I've been experiencing severe illness, characterized by a high fever, chills, intense muscle pain, queasiness, nausea, and excessive sweating, along with unbearable itching sensations all over my body.",malaria,14
+"Lately, I have been experiencing severe illness, characterized by a high fever, chills, and intense itching, accompanied by frequent vomiting, excessive sweating, a headache, and muscle soreness.",malaria,14
+"I experience a red, itchy, and scaly rash on my skin, which tends to worsen during the dry winter months, requiring me to moisturize more often and utilize humidifiers to maintain skin hydration.",psoriasis,18
+"I am experiencing breathing difficulties, a dry cough, and a high fever, accompanied by an excessive production of mucous, and I feel extremely weak and tired.",bronchial asthma,2
+"I'm experiencing significant sleep disturbances due to a persistent high fever, headaches, and chills, and upon waking each day, I'm plagued by severe abdominal pain, accompanied by overwhelming weakness and fatigue.",typhoid,19
+"I've been experiencing a significantly low body temperature and extremely foul-smelling urine, accompanied by severe pain in the kidney area, a strong inability to control my urination, and frequent overwhelming urges to use the bathroom.",urinary tract infection,20
+"I've been experiencing vomiting and abdominal pain, along with significant weight loss and extreme fatigue, and I also have a high fever and jaundice, which is causing my skin to turn yellow.",jaundice,13
+"I'm experiencing severe stomach pain, insomnia, significant anxiety, and a complete loss of appetite.",peptic ulcer disease,16
+"I'm experiencing difficulty breathing, a very high fever, excessive sweating, chills, fatigue, a rapid heartbeat, and I'm coughing up brownish-colored sputum.",pneumonia,17
+"I am suffering from headaches, blurred and distorted vision, excessive hunger, a stiff neck, feelings of depression, irritability, and visual disturbances that I have been experiencing.",migraine,15
+"For the past few days, I have been experiencing headaches and chest pains, and today my dizziness and lack of balance have significantly increased in severity.",hypertension,11
+"I am experiencing a persistent rash accompanied by itching, as well as discolored patches and bumps on my skin that feel like knots or lumps.",fungal infection,9
+"For the past few days, I have been experiencing migraines, accompanied by distorted vision, increased appetite, neck pain, feelings of sadness, irritability, heartburn, indigestion, and frequent headaches.",migraine,15
+"Lately, I have been experiencing frequent headaches and dizziness, and I have also noticed a decline in my ability to concentrate.",hypertension,11
+"I've been experiencing illness recently, characterized by red and watery eyes, persistent sinus pressure, constant fatigue, difficulty breathing, a significant amount of throat mucus, and swollen lymph nodes.",common cold,5
+"I'm experiencing a rapidly spreading skin rash that is extremely itchy, making it difficult for me to sleep at night.",chicken pox,4
+"I am experiencing a skin rash accompanied by fluid-filled blisters that are painful when touched, and I also have a fever.",impetigo,12
+"I am experiencing a skin rash that is causing itchiness and discomfort, characterized by redness and flakiness, and it has been progressing to my chest and abdomen, accompanied by skin peeling.",psoriasis,18
+"I'm experiencing significant joint pain, particularly in my knees and ankles, which are extremely stiff, making mobility difficult, and I'm also feeling severely weak and fatigued.",arthritis,1
+"I've been experiencing frequent sneezing, excessive fatigue, a significant amount of nasal and throat congestion, a sore throat, and swelling in my neck.",common cold,5
+"I have been suffering from severe abdominal pain, constipation, and nausea, which is making me feel extremely weak.",typhoid,19
+"I've had leg cramps for a few days, and I've also noticed what might be a bruise on my calves, although I'm unsure.",varicose veins,21
+"I've been experiencing weakness and achiness recently, with swollen, stiff joints, making it difficult to move and causing significant pain, particularly when walking.",arthritis,1
+"I've been experiencing difficulty breathing recently, characterized by a feeling of insufficient air intake and a persistent cough, accompanied by excessive fatigue and the production of a significant amount of mucus.",bronchial asthma,2
+"I experience frequent and urgent needs to urinate, however, I only pass a small amount of urine each time, and this is accompanied by severe stomach pain and a lack of control over my urinary urges.",urinary tract infection,20
+"I experience swelling and itchiness on my skin, which occasionally flakes, and my lips and cheeks are also swollen, causing ache, while the accompanying puffiness leads to headaches and tearing of the eyes.",allergy,0
+"I have been experiencing back pain, coughing, and limb weakness, along with a sore neck, dizziness, and difficulty maintaining my balance.",cervical spondylosis,3
+"I am experiencing a widespread rash across my entire body, accompanied by intense itchiness, along with vomiting and joint pain.",dengue,6
+"I've been experiencing a severe fever, accompanied by chills and nausea, and I've also had excessive sweating and a headache, along with muscle soreness and an overall feeling of illness.",malaria,14
+"I experience frequent urination and increased hunger, and I often feel dizzy and confused, while also having suffered a loss of vision.",diabetes,7
+"I am experiencing muscle weakness, dizziness, and unsteadiness, along with a cough, back pain, and a sore neck.",cervical spondylosis,3
+"I'm experiencing a skin condition characterized by dry, flaky patches, along with joint pain, and peeling skin specifically on my knees and elbows.",psoriasis,18
+"I am experiencing a stomach ache, fever, chills, and a headache, all at the same time.",typhoid,19
+"I am experiencing a widespread body rash, severe illness, a high fever, and a headache, and I am unsure of the cause.",chicken pox,4
+"I'm experiencing a severe cold, characterized by intense coughing, completely congested sinuses, a loss of smell, chest pain, and significant muscle aches.",common cold,5
+"I've been experiencing severe discomfort and have had intense itching, accompanied by a high fever, chills, nausea, and muscle pain, and I've also been excessively sweating.",malaria,14
+"For the past few days, I have experienced chills, fatigue, and a cough, accompanied by excessive sweating, weakness, and general feelings of being unwell, with additional symptoms including the production of thick, black phlegm, chest pain, and a rapid heartbeat.",pneumonia,17
+"I often experience vomiting and pelvic pain, along with occasional strong-smelling urine and intermittent blood in my urine, and I have difficulty falling asleep due to recurring headaches.",urinary tract infection,20
+"I have been experiencing pains in my chest, headaches, and feelings of dizziness.",hypertension,11
+"I've been experiencing muscle and joint issues, including a tight neck, weak muscles, and swollen joints, which cause stiffness and discomfort, making it difficult to walk and move around.",arthritis,1
+"I've been experiencing severe illness, characterized by a high fever, rapid heartbeat, excessive sweating and shivering, difficulty breathing, and a persistent cough that produces a large amount of brownish phlegm.",pneumonia,17
+"I'm experiencing a rash that is itchy, occasionally red, and rough to the touch, accompanied by small pimples resembling tiny balls and discolored spots, which cause significant irritation and itching.",fungal infection,9
+"I have been experiencing recurring red rashes, persistent skin itching, and the appearance of discolored patches, along with small, growing nodules on my skin.",fungal infection,9
+"I'm experiencing stomach discomfort, dizziness, and lightheadedness, along with a swollen throat that's causing breathing difficulties, intermittent chest pain, and nighttime nausea.",allergy,0
+"I experience frequent urination, but have difficulty fully emptying my bladder when I go, and occasionally I have an intense urge to urinate, with my urine appearing dark or red in color.",urinary tract infection,20
+"I experience painful and bulging veins, and standing for extended periods exacerbates the pain in my legs, which feels similar to cramping.",varicose veins,21
+"I'm experiencing neck pain, along with episodes of lightheadedness and shakiness, accompanied by a dry cough and a noticeable decline in my overall strength.",cervical spondylosis,3
+"I have been experiencing fluctuations in mood and alterations in my menstrual cycle, accompanied by unanticipated vaginal discharge.",drug reaction,8
+"I have been experiencing a cough that produces phlegm, weakness, and disorientation, accompanied by pain in my back and neck.",cervical spondylosis,3
+I have been experiencing frequent headaches along with vision that is often blurred.,migraine,15
+"I am experiencing facial sores that are leaking clear fluid, accompanied by a high fever and nightly chills, resulting in significant sleep disturbances.",impetigo,12
+"I've been experiencing excessive fatigue, struggling to stay awake during the day due to heavy eyelids, and feeling lethargic and unmotivated, while also having difficulty sleeping at night.",chicken pox,4
+"I've been experiencing frequent sneezing and a runny nose, along with overwhelming fatigue and body aches, and I've had a persistent and severe cough, accompanied by a high fever.",common cold,5
+"I'm experiencing a fever, severe lightheadedness, and dizziness, along with a pounding heartbeat, a foggy head, difficulty thinking clearly, and blurred vision.",drug reaction,8
+"I've been experiencing nausea and a persistent need to vomit, accompanied by nightly episodes of high fever and chills, which leave me feeling unwell, and I've also noticed a decrease in my appetite.",dengue,6
+"I'm experiencing itchy and inflamed skin on my calves, which is severe enough to disrupt my sleep, and I'm also worried about the visibility of my protruding blood vessels in that area.",varicose veins,21
+"Lately, I have been experiencing severe illness, characterized by chest pain, persistent nausea, and excessive sweating.",drug reaction,8
+"I'm experiencing difficulty breathing, producing a significant amount of mucus when I cough, chest pain, excessive sweating, and overall feeling extremely unwell.",pneumonia,17
+"I've recently been having stiffness and weakness in the muscles in my neck, along with stiff joints, which makes running difficult due to stiffness and also causes discomfort when walking.",arthritis,1
+"During a conference, I abruptly experienced a headache, chest pain, and dizziness, and subsequently, I have been struggling to concentrate and maintain my focus on the subject matter.",hypertension,11
+"I've been experiencing severe illness, characterized by a fever, significant weight loss, and extreme fatigue, accompanied by jaundice, which has caused my skin and urine to turn yellow, and I've also been suffering from stomach pain.",jaundice,13
+"I've been experiencing significant joint pain recently, with particular stiffness in my neck that limits its mobility, accompanied by swelling in my joints, which causes stiffness and discomfort when I try to move, making walking especially painful.",arthritis,1
+"I've had an itchy rash on my arms and neck all day, causing me significant discomfort.",chicken pox,4
+"I'm experiencing delayed wound healing, accompanied by tingling and numbness in my hands and feet, and overall weakness.",diabetes,7
+"I am experiencing a worsening rash on my face, which is extremely painful and has begun to discharge a yellow fluid.",impetigo,12
+"I've been experiencing severe illness recently, characterized by persistent vomiting, constant fatigue, and significant weight loss, accompanied by jaundice, as evidenced by yellowing skin and dark-colored urine, and I'm also suffering from abdominal pain.",jaundice,13
+"I've been experiencing extreme fatigue, severely red eyes, a congested nose, and a persistent cough that produces a large amount of phlegm, along with swollen lymph nodes.",common cold,5
+"I'm experiencing severe nausea, queasiness, and a high fever, accompanied by intense chills, excessive sweating, muscle pain, and a headache.",malaria,14
+"I have increased my water intake, resulting in more frequent urination, and I consistently experience dryness in my mouth and throat, accompanied by an increased appetite.",diabetes,7
+"I'm experiencing muscle weakness and neck tightness, along with swollen joints, which makes it difficult for me to move around without becoming stiff, and walking is also a challenge.",arthritis,1
+"I've been experiencing difficulty swallowing and a reduced appetite, accompanied by a sore throat and a runny nose.",allergy,0
+"I'm experiencing severe itching, fever, and chills, along with a headache, excessive sweating, nausea, and muscle aches, which are making me feel extremely unwell.",malaria,14
+"I have been experiencing severe headaches, along with vision issues, and persistent nausea that has been making me feel extremely unwell.",migraine,15
+"I've been experiencing significant joint and muscle pain, along with stiffness in my neck, which is making it difficult for me to move, and I also suffer from considerable pain when attempting to turn the wheel while driving my car.",arthritis,1
+"I've been experiencing extreme fatigue and nausea, along with a severe cough and a sore throat, and I'm also dealing with significant sinus pressure and a congested nose, which is leaving me feeling utterly unwell and exhausted.",common cold,5
+"I'm experiencing persistent fatigue and weakness, and despite sleeping a lot, I'm still not feeling rested, along with a severely itchy rash on my neck.",dengue,6
+"I'm currently experiencing a fever, headache, sores located near my nose, and rashes on my neck, which are causing me significant distress.",impetigo,12
+"I experience intermittent throat burning that worsens after eating, and I occasionally have a bitter or sour taste in my mouth.",gastroesophageal reflux disease,10
+"I am experiencing painful and inflamed small red sores located near my nose and neck, accompanied by a high fever.",impetigo,12
+"For a few weeks, I have been experiencing a red and itchy rash with dry, scaly patches on my arms, legs, and chest, accompanied by joint pain.",psoriasis,18
+"I'm experiencing hematuria, occasional nausea during urination, a foul odor in my urine, and intermittent nocturnal fevers, which are causing me concern.",urinary tract infection,20
+"I experience frequent sneezing fits that I'm unable to control, along with a sore throat, and occasional swelling of my lips and the skin around my eyes.",allergy,0
+"I am experiencing a red and swollen skin rash, along with a severe fever and accompanying body pain.",dengue,6
+"I've developed dischromic patches and numerous nodular eruptions on my skin, accompanied by severe itching, and my condition has deteriorated significantly over the past week.",fungal infection,9
+"I have been experiencing headaches, heartburn, acid reflux, and indigestion, while also struggling with feelings of melancholy, impatience, impaired vision, and an increased appetite.",migraine,15
+"I'm experiencing severe abdominal pain, accompanied by vomiting and constipation, which has been causing me concern about my overall health.",typhoid,19
+"I've been experiencing severe pain in my lower abdominal area, accompanied by a sensation of intense bladder fullness when I urinate, and I've also been struggling with weakness and hypothermia since the onset of these symptoms.",urinary tract infection,20
+"I have been experiencing chest pain, dizziness, and a headache that is localized to a specific, narrow area around my head.",hypertension,11
+"I have been having pain in my neck, problems with balance, and feelings of dizziness.",cervical spondylosis,3
+"I'm experiencing a rash characterized by small, bumpy lesions that are both itchy and painful, accompanied by a fever and overwhelming fatigue.",chicken pox,4
+"I've been experiencing headaches and migraines, and I've had difficulty sleeping, accompanied by full-body shaking and twitching, and occasional episodes of lightheadedness.",drug reaction,8
+"I'm experiencing severe illness, characterized by a complete lack of energy, a significant loss of appetite, and the appearance of small red spots on my skin.",chicken pox,4
+"I have been suffering from significant joint pain, particularly in my knees and hands, accompanied by stiffness and swelling, which has been making it difficult for me to walk and perform my usual activities.",arthritis,1
+"I have experienced significant weight gain, resulting in obesity, and have been having strong cravings and urges, while also recently starting a new diabetes medication.",drug reaction,8
+"I am experiencing a widespread red and swollen rash across my entire body, accompanied by itching and discomfort, and I also have a fever.",chicken pox,4
+"I've been experiencing increased thirst and hunger over time, and I occasionally suffer from fatigue.",diabetes,7
+"I experience a sour taste in my mouth, frequent burping and belching, and a sensation of pressure or fullness in my upper abdominal area.",peptic ulcer disease,16
+"I'm experiencing persistent coughing, difficulty breathing, and exhaustion, accompanied by a fever and the production of large amounts of thick, mucusy sputum when I cough, which has left me feeling extremely unwell due to my severe fatigue and overall drained state.",bronchial asthma,2
+"I'm extremely unwell, experiencing a fever, chills, and a headache, along with persistent vomiting and excessive sweating, accompanied by muscle pain and nausea.",malaria,14
+"I experience a sour, acidic sensation in my mouth, accompanied by frequent belching and burping, and a feeling of pressure or fullness in my upper abdomen that persists for a few hours, which is also where I have a painful sensation that intensifies when I eat.",peptic ulcer disease,16
+"I have been experiencing visual problems, including distorted vision and visual disturbances, along with headaches.",migraine,15
+"I've been experiencing issues with my urine, which has an unusual odor and occasionally appears red or black, and I've also been having difficulty sleeping due to fluctuations in my body temperature.",urinary tract infection,20
+"I'm experiencing a fever, chills, vomiting, a headache, excessive sweating, nausea, and muscle aches.",malaria,14
+"I experience intermittent burning stomach pain, frequent burping, and recurring heartburn, accompanied by a persistent sour taste in my mouth.",peptic ulcer disease,16
+"I experience mood swings and difficulty focusing, with a hazy and foggy mind at times, making everyday tasks challenging, and I also have excessive thirst and frequent urination.",diabetes,7
+"I experience skin irritations and rashes, particularly in the skin crevices, and also notice that my skin takes a long time to heal from bruises and cuts.",diabetes,7
+"I've recently been having stiffness and weakness in the muscles in my neck, my joints have become enlarged, and walking has become very difficult due to stiffness, making it extremely uncomfortable.",arthritis,1
+"I am experiencing a widespread rash that is causing redness, itchiness, and pain, and it is progressively covering my entire body.",chicken pox,4
+"I experience frequent nausea, heartburn, and indigestion, accompanied by a burning feeling in my upper abdominal area.",peptic ulcer disease,16
+"I'm experiencing a severe cold, with heavily congested sinuses, red eyes, extreme fatigue, and a strong feeling of exhaustion, accompanied by a significant amount of throat phlegm, swollen lymph nodes, and difficulty breathing.",common cold,5
+"I've been experiencing excessive sweating and heat, accompanied by nausea and vomiting, as well as intermittent shivering, and my skin is severely itchy, while also having a headache and muscle pain.",malaria,14
+"I am experiencing severe and frequent headaches that cause nausea and vomiting, accompanied by blurred vision, neck pain, and feelings of anxiety.",migraine,15
+"I'm experiencing severe sickness with difficulty breathing, excessive sweating, and terrible discomfort, accompanied by chest pain, a significant amount of throat mucus, a rapid heartbeat, and coughing up mucus of an unusual color.",pneumonia,17
+"I experience severe calf cramps that are extremely painful, which occur abruptly and persist for several minutes, significantly impairing my ability to walk and perform daily tasks.",varicose veins,21
+"I've been experiencing persistent fatigue, accompanied by unintended weight loss, and I constantly feel thirsty.",diabetes,7
+"I've been experiencing a variation in my menstrual cycle and some unplanned vaginal discharge, accompanied by intermittent irritability and significant mood fluctuations.",drug reaction,8
+"I'm experiencing a persistent dry cough, along with occasional throat pain that tends to resolve, accompanied by palpitations and a lack of improvement in my infections.",diabetes,7
+"I am experiencing nausea, shakiness, and sickness, along with a sore throat that causes breathing difficulties, intermittent nighttime chest pains, and periodic bouts of sickness.",allergy,0
+"I'm experiencing a severe cough, extreme fatigue, and a high fever, accompanied by shallow breathing, and when I cough, I produce an excessive amount of saliva.",bronchial asthma,2
+"I'm experiencing a red and burning rash that's present on my face, neck, and arms, which is causing me concern.",impetigo,12
+"I experience a severe burning sensation in my legs, which intensifies when I am standing or walking for extended durations.",varicose veins,21
+"I am experiencing nasal congestion and a stuffy nose, along with occasional nighttime chest discomfort, and I have also lost my sense of smell and taste.",allergy,0
+"I've been experiencing persistent back pain, a lingering cough, and weakness in both my arms and legs, accompanied by neck discomfort, dizziness, and difficulty maintaining my balance.",cervical spondylosis,3
+"I've been experiencing migraines and headaches, and I've also been having trouble sleeping, while additionally, my entire body has been shaking and shivering, and I occasionally feel dizzy.",drug reaction,8
+"I am experiencing a severe headache, muscle aches, nausea, and a high fever, accompanied by chills and excessive sweating.",malaria,14
+"Lately, I have been experiencing significant illness, characterized by frequent nausea and vomiting, a decreased appetite, and pronounced weakness.",typhoid,19
+"I experience difficulty breathing and become breathless easily, accompanied by eye pain, a persistent dry cough, and swelling in my face and body.",allergy,0
+"I've been experiencing skin issues lately, characterized by itchiness, rashes, discoloration in certain areas, and the appearance of new lumps or bumps on my skin.",fungal infection,9
+"I'm experiencing difficulties with concentration and focus, along with recurring headaches, chest pain, and dizziness, which leave me feeling unbalanced and unstable.",hypertension,11
+"I am experiencing a widespread body rash, accompanied by intense itchiness, with firm bumps and areas of discoloration that are darker than the surrounding skin, which is causing significant discomfort.",fungal infection,9
+"I'm experiencing a widespread body rash accompanied by intense itchiness, along with overwhelming fatigue and a complete loss of appetite.",chicken pox,4
+"I am experiencing weakness and a fever, along with itchy and uncomfortable facial sores that occasionally discharge a yellow fluid.",impetigo,12
+"I experience heartburn and indigestion, and frequently regurgitate my food, while also struggling to swallow, and I have a persistent ache in my upper abdominal area, which disrupts my sleep due to the discomfort.",gastroesophageal reflux disease,10
+"I am experiencing neck pain, back pain, numbness in both my arms and legs, dizziness, balance problems, and a persistent cough.",cervical spondylosis,3
+"Since starting this medication, I have experienced significant weight gain, increased hunger for various foods, and a notable rise in my food consumption compared to my previous eating habits.",drug reaction,8
+"I've been experiencing extreme fatigue recently, and for the past few days, I've had a persistent cough, worsening shortness of breath, and a significant amount of phlegm production, accompanied by a severely elevated fever.",bronchial asthma,2
+"I'm experiencing a severe headache, a high fever, and body aches all over, along with chills, which is causing me concern about my overall health.",dengue,6
+"I've been experiencing fatigue, dizziness, and itchiness, and I've also lost weight and developed a fever, with additional symptoms including dark urine, yellowish skin discoloration, and recurring stomach pain.",jaundice,13
+"I'm experiencing muscle weakness and neck stiffness, along with swollen joints, which causes me pain when I walk.",arthritis,1
+"I am experiencing difficulty focusing and mental fogginess, along with memory problems, frequently forgetting things.",drug reaction,8
+"I am experiencing severe itching, chills, and a high fever, along with a headache, muscle aches, nausea, and excessive sweating.",malaria,14
+"I experience intermittent burning stomach pain, accompanied by excessive gas and bloating, and have been experiencing weight loss due to a decreased appetite, with occasional episodes of dark, tarry stools and vomiting blood.",peptic ulcer disease,16
+"I have been experiencing dizziness, headaches, and pains in my chest.",hypertension,11
+"I am experiencing headaches, chest pains, and lightheadedness, which are making it difficult for me to focus and concentrate while I am at work.",hypertension,11
+"I'm experiencing itchy rashes on my arms and neck, which worsen with scratching, accompanied by a fever, and the intense itching is particularly bothersome.",chicken pox,4
+"I experience regurgitation of food or acid into my throat, accompanied by chest pain that intensifies when I'm in a reclined position, and I frequently suffer from heartburn or indigestion after consuming food, which often results in vomiting.",gastroesophageal reflux disease,10
+"I'm experiencing severe exhaustion, significant weight loss, and unbearable itching, along with persistent nausea, yellowish skin discoloration, a fever, dark-colored urine, and stomach pain.",jaundice,13
+"I've been observing that the blood vessels in my legs appear more prominent than they typically do, which is somewhat worrisome, and I'm also experiencing daily leg cramps.",varicose veins,21
+"I'm experiencing multiple itchy skin lesions that are occasionally red or bumpy, and often discolored, along with small, rounded bumps resembling balls.",fungal infection,9
+"I experience trouble focusing and frequently have memory lapses, which are accompanied by poor mental clarity and difficulties with recall.",drug reaction,8
+"I am experiencing severe pain from a rash on my legs, accompanied by a cramp and noticeable visible veins on my calf.",varicose veins,21
+"I experience frequent urination with minimal output, accompanied by stomach pain and a lack of control over my urgent need to urinate.",urinary tract infection,20
+"I've been experiencing skin issues recently, characterized by intense itchiness, rash formation, discoloration of certain skin patches, and the appearance of new lumps or bumps.",fungal infection,9
+"I am experiencing constant sneezing and a persistent runny nose, along with itchy and frequently watery eyes, and a relentless cough, accompanied by a continuous headache and overwhelming fatigue.",allergy,0
+"I'm experiencing excessive coughing, difficulty breathing, profound fatigue, weakness, and a severely elevated fever.",bronchial asthma,2
+"I experience symptoms similar to asthma, including wheezing and breathing difficulties, along with frequent fevers and headaches, constant fatigue, and additional issues like a runny nose and itchy eyes.",allergy,0
+"For the past few days, I have been experiencing vomiting and diarrhea, and I'm struggling to retain liquids, accompanied by a fever, headache, and stomach pain, which has left me feeling extremely weak and unable to perform any physical activities.",typhoid,19
+"I'm experiencing a red and blistery rash on both my face and neck, which is causing me concern.",impetigo,12
+"I have a crusted sore on my nose that is sensitive to the touch, which previously discharged a yellow-rust colored fluid and is responding slowly to treatment with medication.",impetigo,12
+"I've been experiencing persistent fatigue, a lingering cough that refuses to subside and is now causing discomfort, chest tightness, a rapid heartbeat, and I'm producing phlegm of an unusual color when I cough.",pneumonia,17
+"I experience persistent stomach pain that interferes with my sleep, and using the bathroom leaves me feeling fatigued, resulting in a lack of appetite, while also causing me constant worry.",peptic ulcer disease,16
+"I'm experiencing frequent sneezing and a constantly runny nose, along with itchy and watery eyes, and a persistent cough, while also having a constant headache.",allergy,0
+"I've been experiencing chills and shivering, along with severe pain in my back and eyes, and I have also observed red spots on both my back and neck.",dengue,6
+"I have been experiencing nausea and vomiting, and my head is severely aching, while also noticing red spots on my arms.",dengue,6
+"I've been experiencing nausea and a sensation of impending vomiting, accompanied by a sharp pain located behind my eyes and a rash of red spots covering my back.",dengue,6
+"For the past three days, I have been experiencing low temperatures, hematuria, a strong unpleasant odor in my urine, severe headaches, and urinary incontinence, marked by an inability to control my urination.",urinary tract infection,20
+"I'm experiencing severe abdominal pain, diarrhea, a headache, and a complete loss of appetite.",typhoid,19
+"I experience a burning sensation in my stomach, which intensifies when I'm in a reclined position, and I also suffer from pain after consuming specific foods, such as spicy or acidic ones, which can be followed by loose stools.",peptic ulcer disease,16
+"I'm experiencing persistent fatigue and weakness, along with a relentless cough, a severely elevated fever, difficulty breathing, and a significant amount of mucus production.",bronchial asthma,2
+"I am experiencing cloudy and strongly odorous urine, along with frequent nighttime urination and recurring fevers.",urinary tract infection,20
+"I am experiencing a widespread rash that covers my entire body, characterized by itchy patches that are noticeably darker than my surrounding skin, along with the presence of firm lumps.",fungal infection,9
+"I experience frequent vomiting, which has led to a loss of appetite, and I also suffer from constant pain in my joints and back.",dengue,6
+"I'm experiencing intense itchiness from a rash on my skin, accompanied by discolored patches and small, knot-like bumps, which I suspect could be a fungal infection.",fungal infection,9
+"For the past few days, I have been experiencing feverish and chilly sensations, along with excessive sweating, a headache, muscle aches, and nausea.",malaria,14
+"I have been suffering from persistent fatigue, a general feeling of being unwell, and low energy levels that persist despite getting adequate sleep, accompanied by recurring joint pain and stiffness, particularly in my knees and ankles.",psoriasis,18
+"Lately, I have been experiencing illness with symptoms including a high fever, chills, vomiting, excessive sweating, a headache, nausea, and severe muscle soreness.",malaria,14
+"I am experiencing prominent blood vessels on my calves, which are causing me to feel self-conscious and embarrassed, and I think this issue may be related to my excess weight.",varicose veins,21
+"I'm experiencing significant joint pain, primarily in my knees and hips, which is severely limiting my mobility and causing persistent stiffness, and this discomfort is also interfering with my ability to sleep due to the constant pain.",arthritis,1
+"I'm experiencing a painful, red rash on my face, particularly in the area surrounding my nose, accompanied by yellow, oozing sores.",impetigo,12
+"I am experiencing a fever, back pain, rashes on my arms and neck, and pain behind my eyes, which have been causing me concern about my overall health.",dengue,6
+"I've been experiencing muscle weakness and neck stiffness, while my joints are swollen, causing stiffness and discomfort when I move, and even walking has become uncomfortable.",arthritis,1
+"I experience persistent hunger and increased appetite, and my stomach often cramps and spasms intermittently, and after eating, I consistently feel bloated and gassy.",peptic ulcer disease,16
+"I am experiencing severe muscle pain, chills, nausea, and a high fever, accompanied by a headache and excessive sweating.",malaria,14
+"I am having issues with bowel movements, including both constipation and diarrhea, and I have also been noticing a decrease in my appetite and overall energy levels.",peptic ulcer disease,16
+"I experience a metallic sensation in my mouth, along with alterations in my sense of taste and smell, and I occasionally suffer from aches in my muscles and joints.",drug reaction,8
+"I am experiencing significant neck pain and muscle weakness, along with swollen joints and substantial stiffness that makes walking very uncomfortable due to the discomfort it causes.",arthritis,1
+"For the past few days, I have been experiencing a severe stomach ache, accompanied by a fever and chills, and my overall condition has not improved.",typhoid,19
+"I experience throat hoarseness or soreness, particularly in the mornings, along with persistent discomfort and bad breath in my throat, and I also have recurring belching, as well as a burning chest sensation that occurs when I'm lying down.",gastroesophageal reflux disease,10
+"For the past week, I have been experiencing severe illness characterized by persistent vomiting, diarrhea, significant weight loss, a high fever, a debilitating headache, and intense stomach pain.",typhoid,19
+"I've been experiencing severe nausea, chest pain, significant nervousness, and frequent shivering.",drug reaction,8
+"I frequently experience a strong and urgent need to urinate, along with feelings of dizziness and confusion, and I have also suffered a loss of vision.",diabetes,7
+"I'm experiencing significant discomfort in my legs, characterized by cramps during exercise and pronounced visibility of the blood vessels.",varicose veins,21
+I am experiencing varicose veins located in my legs.,varicose veins,21
+"I've been experiencing severe illness, characterized by persistent vomiting, a complete lack of energy, and significant weight loss, along with jaundice indicated by yellow skin and dark urine, and I'm also suffering from abdominal pain.",jaundice,13
+"For the past few days, I have been experiencing severe illness, characterized by persistent vomiting, complete loss of energy, and significant weight loss, accompanied by jaundice, as evident from my yellowish skin and dark-colored urine, and I am also suffering from abdominal pain.",jaundice,13
+"I am experiencing severe itching, nausea, a high fever, chills, and headaches, along with muscle aches and excessive sweating.",malaria,14
+"I am experiencing neck pain, back pain, and muscle weakness, along with a persistent cough, and I have also been having difficulty with balance and dizziness.",cervical spondylosis,3
+"I'm experiencing hair loss, and my hair has become extremely dry and itchy, while my dandruff has intensified and my skin is also severely dry.",drug reaction,8
+"After eating, I experience a burning sensation in my throat, and occasionally, I also have a bitter or sour taste in my mouth that makes me feel nauseous.",gastroesophageal reflux disease,10
+"I'm experiencing difficulty breathing, excessive sweating, and general malaise, with chest pain, a significant amount of throat mucus, and persistent coughing that produces discolored phlegm.",pneumonia,17
+"I experience severe chest pain and significant heartburn and indigestion, particularly after consuming spicy or fatty foods, and my discomfort worsens when I bend over or lie down.",gastroesophageal reflux disease,10
+"I've been suffering from severe itching, chills, vomiting, and a high fever, accompanied by a headache, excessive sweating, nausea, and painful muscle aches.",malaria,14
+"I've been experiencing illness and a decreased appetite, accompanied by the appearance of itchy red spots on my face, neck, and arms that itch upon contact.",chicken pox,4
+"I have been experiencing headaches, blurred vision, and acid reflux, which have been bothersome and disrupting my daily activities.",migraine,15
+"I've been experiencing persistent dizziness and lightheadedness, along with difficulty balancing, and I've also had a constant headache that persists.",hypertension,11
+"I experience headaches and blurred vision, and additionally, I suffer from acid reflux and indigestion following meals.",migraine,15
+"I'm experiencing a severe fever that worsens at night, accompanied by a headache, constipation, and diarrhea, and I've lost my appetite, making it unappealing to eat.",typhoid,19
+"I experience recurring headaches and vision blurriness, and I am also dealing with digestive issues, including acid reflux and difficulty with food digestion.",migraine,15
+"While exercising, I abruptly experienced a headache, chest pain, and dizziness, and since that time, I have been having difficulty maintaining my balance.",hypertension,11
+"I am experiencing neck pain, dizziness, and a loss of balance, along with numbness in both my arms and legs, and I also have a cough and back pain.",cervical spondylosis,3
+"I experience skin irritation characterized by itchiness, redness, and occasional flaking, accompanied by facial and lip swelling, which is particularly bothersome, and when the swelling worsens, it is often followed by watery eyes and headaches.",allergy,0
+"I have a skin condition characterized by a silvery coating, mainly on my back, arms, and scalp, which consists of small, flaky scales that readily come off when I scratch the affected areas.",psoriasis,18
+"I've been experiencing neck muscle stiffness and weakness, along with joint stiffness, making movement difficult and causing pain while walking.",arthritis,1
+"I've been experiencing widespread itching across my entire body, accompanied by the appearance of red, scaly patches and small bump-like nodules on my skin.",fungal infection,9
+"I am experiencing a rash on both my back and chest, accompanied by itchiness, occasional flakiness, and the appearance of marks on my body.",drug reaction,8
+"For the past few days, I have been experiencing intermittent and uncomfortable diarrhea, accompanied by stomach aches and episodes of vomiting.",typhoid,19
+"I've been experiencing difficulty with concentration and focus, along with dizziness, and have also had a headache and chest pain.",hypertension,11
+I've been experiencing blurred vision with distorted images for some time now.,migraine,15
+"For the past few days, I have been experiencing a worsening fever, accompanied by severe respiratory issues, including difficulty breathing and a persistent cough that produces a large amount of phlegm, along with overwhelming fatigue and weakness.",pneumonia,17
+"I'm experiencing severe itchiness on my skin, which occasionally erupts into a rash, and I've also noticed discolored skin patches and periodic small bump-like nodules forming on my skin.",fungal infection,9
+"I'm experiencing severe fatigue, a racing heartbeat, and difficulty breathing, while also having chills, sweating, and shivering, and I'm coughing up brown mucus.",pneumonia,17
+"I experience severe heartburn and a sensation of choking while eating, accompanied by significant stomach pain and frequent vomiting.",gastroesophageal reflux disease,10
+"I have been experiencing frequent vomiting, which has led to a loss of appetite, and I also have skin rashes and eye pain that are preventing me from sleeping properly.",dengue,6
+"I'm experiencing extreme fatigue and weakness, to the point where getting out of bed in the morning is a significant struggle and I have difficulty remaining awake throughout the day.",chicken pox,4
+"Lately, I've been experiencing fatigue, along with sinus congestion, red eyes, a scratchy throat, and a persistent cough that produces a significant amount of phlegm, accompanied by swollen lymph nodes.",common cold,5
+"I'm experiencing persistent vomiting, a complete loss of appetite, and constant pain in my muscles, joints, and back, which is now accompanied by a developing fever.",dengue,6
+"Lately, I have been experiencing severe illness, characterized by intense itching, frequent vomiting, and overwhelming fatigue, accompanied by significant weight loss and a high fever, along with jaundice indicated by yellow skin and dark urine, and also suffering from abdominal pain.",jaundice,13
+"For the past few days, I have been experiencing severe illness characterized by a high fever, chills, and intense itching, accompanied by frequent vomiting and excessive sweating, along with a headache, nausea, and aching sensations throughout my body.",malaria,14
+"I'm experiencing frequent and severe urination discomfort, including burning sensations and pain while urinating, accompanied by a fever and a persistent urge to urinate.",urinary tract infection,20
+"I am experiencing headaches, chest discomfort, and lightheadedness, along with difficulties concentrating and staying focused on my work.",hypertension,11
+"I've been experiencing intense itchiness recently, accompanied by rashy spots scattered across my skin, along with discolored areas and hard bumps, which have been persistent and are causing me concern.",fungal infection,9
+"I've been experiencing headaches, chest discomfort, lightheadedness, difficulty focusing, and a sensation of being unsteady, which has affected my balance.",hypertension,11
+"I experience stomach pain that intensifies when bending or lying down, and certain foods, such as spicy or acidic ones, trigger discomfort, which occasionally leads to loose stools.",peptic ulcer disease,16
+"I experience severe heartburn and indigestion, particularly after consuming spicy or fatty foods, and I also suffer from chest pain that occurs when I lean forward or am in a reclined position.",gastroesophageal reflux disease,10
+"I have been experiencing chills and shivering, accompanied by a high fever, and have developed rashes on my arms along with red spots on my neck.",dengue,6
+"I experience a skin condition characterized by dry, red, scaly patches that are often itchy and painful, and these symptoms tend to intensify when I am under stress or exposed to specific triggers, including sunlight and certain chemicals.",psoriasis,18
+"I have itchy rashes covering my entire body, I've lost my appetite, and I'm experiencing excessive fatigue throughout the day, leaving me with a persistent feeling of general bodily discomfort.",dengue,6
+"I've been experiencing persistent chills despite the warm weather, along with back pain and the appearance of red spots on my arms.",dengue,6
+"For the past few days, I have had a severe headache, which has been accompanied by eye pain, and I have also been feeling extremely tired and fatigued, to the point where I am unable to work a full day.",dengue,6
+"I experience severe stomach pain and frequent acid reflux, and vomiting occurs often after meals.",gastroesophageal reflux disease,10
+"I am experiencing severe headaches that are affecting my vision, accompanied by nausea, vomiting, and increased sensitivity to both light and sound.",migraine,15
+"I'm experiencing a fever, fatigue, and a loss of appetite, accompanied by a rash of red spots covering my entire body.",chicken pox,4
+"I am experiencing severe itching, chills, vomiting, and a high fever, accompanied by a headache, excessive sweating, nausea, and muscle pain.",malaria,14
+"I'm experiencing weakness and fatigue, along with a decreased ability to taste and smell, and I occasionally have episodes of rapid heartbeat or lightheadedness, which makes me feel like I might faint.",diabetes,7
+"I have been experiencing a widespread, intensely itchy rash covering my entire body for several days, which is progressively worsening, characterized by redness, bumpiness, darkened spots, and small nodular breakouts.",fungal infection,9
+I have developed a skin rash that initially appeared near my nose and is now spreading to other areas of my body.,impetigo,12
+"I frequently experience a burning feeling in my throat, particularly following meals, and occasionally I get a bitter or sour taste afterwards that leaves me feeling unwell.",gastroesophageal reflux disease,10
+"Lately, I have been experiencing severe illness, characterized by a high fever, chills, and intense itching, accompanied by frequent vomiting, excessive sweating, a headache, nausea, and muscle soreness.",malaria,14
+"I am experiencing a red, itchy rash, primarily concentrated around my nose, mouth, and eyes on my face, and I also have inflammation in my nails.",psoriasis,18
+"I have a skin condition characterized by a silvery coating, predominantly on my back and arms, comprising tiny scales that readily flake off when touched, and I am experiencing widespread rashes across my body.",psoriasis,18
+"I'm experiencing difficulty eating due to nausea, and I'm also suffering from severe heartburn and a tingling feeling in my throat.",gastroesophageal reflux disease,10
+"I'm suffering from heartburn and indigestion, and I consistently vomit all the food I consume, while also having trouble swallowing due to food becoming lodged in my throat, and I'm feeling pain in my upper abdominal area.",gastroesophageal reflux disease,10
+"I'm experiencing difficulty breathing and excessive sweating, along with a severely sore throat and a significant amount of mucus, while my heart is beating rapidly and I have chest pain, and I'm also coughing up bloody mucus.",pneumonia,17
+"I have been experiencing headaches, acid reflux, and indigestion, along with a sore neck, symptoms of depression, irritability, and visual disturbances, all of which have been ongoing for a while now.",migraine,15
+"I've been experiencing intense itching, along with a worsening rash, discolored skin patches, and small nodular lumps that have developed over time.",fungal infection,9
+"I experience recurring, frequent needs to urinate, yet upon going to the bathroom, I only release a small amount of urine, which is cloudy, has a strong odor, and causes pain while urinating, accompanied by nausea and vomiting.",urinary tract infection,20
+"I've been experiencing severe fatigue and illness, along with weight loss and a fever, for some time, and I've also noticed that my urine has become darker, my skin has taken on a yellow hue, and I'm suffering from stomach pain.",jaundice,13
+"I am experiencing headaches, blurred vision, and stomach issues, along with a stiff neck, symptoms of depression, increased impatience, and disturbances in my vision.",migraine,15
+"I've been experiencing severe illness and have developed a widespread rash covering my entire body, which is causing me concern about its potential cause.",chicken pox,4
+"I'm experiencing difficulty breathing, excessive sweating, and a significant amount of mucous in my throat, which is making me feel unwell, while also having chest pain, a rapid heartbeat, and coughing up mucus that is red in color.",pneumonia,17
+"I am experiencing a widespread rash that covers my entire body, accompanied by intense itchiness and severe sickness.",chicken pox,4
+"I constantly feel exhausted and fatigued, my eyesight is blurry and appears to be deteriorating, and I occasionally experience episodes of dizziness and lightheadedness.",diabetes,7
+"I've been experiencing widespread itching, persistent vomiting, significant weight loss, and constant fatigue, along with yellow discoloration of my skin and urine, and I'm also having stomach pain.",jaundice,13
+"I've experienced a rapid onset of skin peeling on my arms, legs, and back, accompanied by joint pain and the appearance of skin rashes, which are now spreading to various other areas of my body.",psoriasis,18
+"I'm experiencing a persistent dry cough, along with recurring infections that are taking a long time to heal, and I'm also having episodes of palpitations.",diabetes,7
+"I'm experiencing discomfort due to swollen, itchy, and painful small lymph nodes on my arms and face, which have been persistently bothering me throughout the day.",chicken pox,4
+"For the past few days, I have been experiencing severe diarrhea, which has been accompanied by abdominal cramps and bloating, making my condition really bad.",typhoid,19
+"I've been experiencing neck and back pain, along with weakness in both my arms and legs, and have also had a persistent hacking cough, accompanied by dizziness and difficulty balancing.",cervical spondylosis,3
+"I have been experiencing leg swelling for several weeks, which has progressively worsened, and I have also noticed a pronounced visibility of veins on my calves.",varicose veins,21
+"For the past few days, I have been experiencing illness with a sore throat, a runny nose, and difficulty swallowing.",allergy,0
+"For the past few days, I have had severe headaches and joint pain, accompanied by a mild fever and chills.",dengue,6
+"I've been experiencing extreme fatigue and weakness, along with a severely high fever, for some time, which has been exacerbated by persistent coughing that produces a large amount of mucus.",bronchial asthma,2
+"I've been experiencing urine with an unusual smell, which has appeared red at times and black at others, and sometimes both colors are present, accompanied by significant fluctuations in my body temperature, causing nighttime disturbances.",urinary tract infection,20
+"I frequently experience belching and burping, and I also suffer from recurring chest discomfort that spreads to my neck, jaw, and arm, accompanied by a feeling of tightness and stress in my chest.",gastroesophageal reflux disease,10
+"I experience intermittent chest burning, along with a sensation of food or acid reflux in my throat, and my chest discomfort worsens when I lie down, while also suffering from frequent heartburn, indigestion, and vomiting after meals.",gastroesophageal reflux disease,10
+"I've had excessive itching recently, resulting in frequent scratching, and my skin has broken out in numerous rash-like areas, with some discolored patches and several painful lumps.",fungal infection,9
+"I'm experiencing redness and irritation on my skin, particularly on my arms, face, and back, which is often accompanied by itchiness and discomfort, and I've also noticed inflammation of my nails with tiny indentations, all of which have been ongoing for a duration I've never experienced before.",psoriasis,18
+"I'm experiencing frequent sneezing, constant eye watering, a stuffed nose that's making breathing difficult, persistent fatigue, and a significant amount of phlegm coughed up, along with swollen lymph nodes.",common cold,5
+"I'm experiencing excessive hunger and an insatiable appetite, while also suffering from intermittent stomach pain and cramping, and after eating, I consistently get severe gas and bloating.",peptic ulcer disease,16
+"I've been having joint pain and my skin has been peeling, which has me concerned about my overall health.",psoriasis,18
+"I am experiencing a red and itchy rash with silvery scales, affecting my back, elbows, and knees.",psoriasis,18
+"I am experiencing a poorly healing wound, along with numbness and tingling sensations in both my hands and feet.",diabetes,7
+"I'm experiencing excessive sweating and shortness of breath, my throat is congested with phlegm and I'm feeling terribly unwell, with a rapid heartbeat, chest pain, and a persistent cough that brings up brown mucus.",pneumonia,17
+"I'm experiencing numerous small red spots scattered across my entire body, which are causing me concern, and I've also noticed a loss of appetite, severe nightly headaches, and overwhelming exhaustion every evening.",chicken pox,4
+"I'm experiencing a very high fever, accompanied by excessive sweating, chills, vomiting, and severe itching all over my body, along with queasiness, a headache, and extremely painful muscle discomfort.",malaria,14
+"For the past week, I have been experiencing a headache that has been increasing in severity, accompanied by abdominal pain, constipation, and diarrhea.",typhoid,19
+"I experience intermittent stomach burning that worsens with the consumption of specific foods, such as spicy or acidic items, and it is also accompanied by occasional loose stools.",peptic ulcer disease,16
+"I'm experiencing persistent diarrhea and constipation, which is severely bothering me, accompanied by a severe stomachache, constant fatigue, and a complete loss of appetite.",typhoid,19
+"I experience skin rashes that occasionally lead to flaking, making me more prone to illness, and I also have episodes of hand tremors and overall shakiness.",drug reaction,8
+"I am experiencing itchy and inflamed red spots on both my arms and legs, along with nausea and a persistent urge to vomit, accompanied by a mild fever.",dengue,6
+"I am experiencing a skin rash that is causing itchiness and irritation, accompanied by flakiness, which has progressed to affect additional areas of my body, including my chest and abdomen, with symptoms worsening during nighttime hours.",psoriasis,18
+"I'm experiencing skin rashes that itch upon contact, persistent joint pain throughout the day, and overall malaise, while at night, I have mild fever and chills, making it hard to sleep.",dengue,6
+"I'm experiencing a persistent cough, difficulty breathing, extreme weakness, and fatigue, along with a very high fever, and I'm producing a large amount of mucus, which is leaving me feeling extremely weak and tired.",bronchial asthma,2
+"I experience intermittent burning stomach pain, accompanied by difficulty swallowing, bloating, gas, and a persistent bitter taste in my mouth.",peptic ulcer disease,16
+"I experience skin rashes and irritations, particularly in the skin folds, and also have cuts and bruises that take a relatively long time to heal.",diabetes,7
+"For the past few days, I have been experiencing fatigue and weakness, accompanied by a fever and stomach pain, and I am unsure of the cause of these symptoms.",typhoid,19
+"I'm experiencing a severely high fever, intense itching, shaking, and frequent vomiting, along with a headache, excessive sweating, nausea, and muscle aches.",malaria,14
+"I'm experiencing frequent sneezing and a runny nose, along with overwhelming fatigue, a headache, and what I believe to be a fever.",common cold,5
+"I am experiencing queasiness, sickness, and dizziness, and I have a swollen throat that is causing breathing difficulties, intermittent chest pain at night, and recurring episodes of feeling unwell.",allergy,0
+"I have been experiencing severe illness, characterized by widespread body pain and a complete loss of appetite, accompanied by painful rashes on my arms and face, as well as severe pain behind my eyes.",dengue,6
+"I experience significant leg pain, particularly when standing or walking for extended periods, and my calves are swollen and red.",varicose veins,21
+"I've been experiencing a frequent and urgent need to urinate, which is more often than my normal pattern, and it's often accompanied by painful urination, with the presence of blood in my urine and a strong unpleasant odor.",urinary tract infection,20
+"I experience asthma, which causes me to have wheezing and breathing difficulties, accompanied by headaches, fevers, and persistent fatigue.",allergy,0
+"I'm experiencing intense itching, chills, and a high fever, accompanied by a headache, excessive sweating, nausea, and muscle aches.",malaria,14
+"I am experiencing a red, itchy, painful, and blistering rash on my face, accompanied by flu-like symptoms, including fever and body pain.",impetigo,12
+I experience difficulty swallowing due to a sensation of throat constriction and a foul taste in my mouth.,gastroesophageal reflux disease,10
+"I have been experiencing headaches for a while, which are typically located on the left side of my head and are extremely painful, often accompanied by nausea and dizziness.",migraine,15
+"I experience calf cramps while walking, which I attribute to my weight, and I also become fatigued after a period of working.",varicose veins,21
+"Lately, I have been experiencing severe illness, characterized by persistent coughing, difficulty breathing, chills, fever, weakness, fatigue, and production of excessive phlegm.",pneumonia,17
+"I have been experiencing a high fever for the past few days, accompanied by thick saliva, a dry cough, and noticeable weakness.",bronchial asthma,2
+"I am experiencing headaches, chest discomfort, and dizziness, which is making me feel unsteady, and I am also having difficulty concentrating.",hypertension,11
+"I've had a persistent cough, chills, and a congested nose, accompanied by facial pain, chest discomfort, and muscle aches, and I've also been producing unpleasant mucus, while experiencing a complete loss of smell.",common cold,5
+"I'm experiencing skin issues with numerous itchy bumps that occasionally become red or rough, accompanied by peculiar pimples resembling small balls and discolored spots that differ in color from the surrounding skin.",fungal infection,9
+"I am experiencing a worsening rash on my face, characterized by redness, inflammation, and bleeding blisters containing clear pus, which is causing significant pain.",impetigo,12
+"I've been experiencing significant difficulty breathing and frequent coughing, along with a fever and overwhelming weakness, which is causing me concern that I may have a serious underlying condition.",bronchial asthma,2
+"I've been experiencing severe nausea, chest discomfort, and frequent shivering, along with feelings of nervousness, and I've noticed the chest discomfort has been ongoing, all while taking a new high blood pressure medication.",drug reaction,8
+"I am experiencing severe pain in my lower abdominal area, which intensifies to an extreme level when I urinate, and I have also been feeling weak and having a low body temperature.",urinary tract infection,20
+"I experience frequent pain and bleeding from the thick, cracked skin on my fingers and soles, which is also accompanied by itchiness and a scaly texture.",psoriasis,18
+"I am experiencing a sore throat and frequent sneezing, which is persistent and uncontrollable once it starts, accompanied by occasional facial swelling, particularly in the areas of my lips and the skin around my eyes.",allergy,0
+"I have painful, red, and crusty sores around my nose and lips on my face, which are discharging a yellow or rust-colored fluid.",impetigo,12
+"I'm experiencing significant blood and iron loss due to persistent bloody stools, resulting in anaemia and a pronounced feeling of weakness.",peptic ulcer disease,16
+"For the past few days, I have been experiencing severe illness, characterized by persistent vomiting, diarrhea, and extreme fatigue, along with jaundice, as evidenced by yellow skin and dark urine, and I am also suffering from abdominal pain.",jaundice,13
+"I've been experiencing significant muscle weakness and stiffness in my neck, along with swollen joints, which has made it difficult for me to move around and walk.",arthritis,1
+"I'm experiencing a severely itchy rash that covers my entire body, accompanied by a fever, headaches, body aches, and chills.",dengue,6
+"I've been experiencing severe illness, characterized by a fever, significant weight loss, and extreme fatigue, accompanied by jaundice, which has caused my skin and urine to turn yellow, and I've also been suffering from stomach pain.",jaundice,13
+"I've been experiencing difficulty breathing, severe coughing, and extreme fatigue, accompanied by a fever and the production of large amounts of thick, sticky mucus, which has left me feeling utterly exhausted and drained.",bronchial asthma,2
+"I've noticed bulging veins in my legs, which is worrying me, and I'm concerned that my excess weight may be contributing to this issue.",varicose veins,21
+"I have noticeable swollen and twisted veins on my lower legs, especially when I'm physically active, and they cause me discomfort and cramping sensations.",varicose veins,21
+"I've been experiencing intense itching sensations all over my body, accompanied by a widespread, severely inflamed rash.",chicken pox,4
+"I've been experiencing a persistent, uncontrollable cough with accompanying shortness of breath, and I've been producing a significant amount of thick, sticky phlegm, which has left me extremely fatigued and lacking energy.",bronchial asthma,2
+"I've been experiencing persistent illness over the past few days, marked by recurring chills and excessive fatigue. My cough has been ongoing, accompanied by difficulty breathing upon coughing and chest discomfort, as well as the production of thick, rust-colored mucus.",pneumonia,17
+"I've been experiencing a high temperature and developed a painful, reddish skin eruption on my facial area, neck, and upper limbs, which has been causing me concern about my overall well-being.",impetigo,12
+"I've been experiencing persistent back pain, along with a lingering cough, and my muscles have been feeling fatigued, especially in my limbs. Additionally, I've been struggling with balance and my lower extremities feel unsteady, which has also been causing discomfort in my neck.",cervical spondylosis,3
+"My legs have become quite tender with visibly swollen veins that are bulging out from under my skin, making me feel quite self-conscious about my appearance.",varicose veins,21
+"I've got red, inflamed patches on my skin that are itchy and occasionally cause discomfort, mostly found on my knees, elbows, and scalp.",psoriasis,18
+"I've been experiencing a strong burning sensation while urinating, which can be extremely painful at times and is accompanied by a foul odor, causing me to need to urinate more frequently, especially during the nighttime hours.",urinary tract infection,20
+"I've been experiencing severe muscle weakness, particularly in my neck, along with stiffness in my joints, and it's been challenging to walk or move around without experiencing significant discomfort and stiffness.",arthritis,1
+"I've been experiencing severe congestion, constant sneezing, and a stuffy nose, along with facial pain and difficulty smelling, accompanied by persistent coughing, chest pain, and muscle aches, for several days.",common cold,5
+"I've been experiencing severe, recurring headaches that predominantly affect one side of my head, accompanied by prolonged episodes of nausea, frequent vomiting, and heightened sensitivity to both light and noise.",migraine,15
+"I've been experiencing intense sweating, severe nausea, muscle pain, and a pounding headache, accompanied by a high fever, intense itching, and episodes of chills and vomiting that have been ongoing.",malaria,14
+"My neck has been extremely stiff and my muscles have been extremely weak, making it hard for me to move around comfortably due to swelling in my joints, especially in my neck, which makes walking a real challenge.",arthritis,1
+"I've been experiencing intense irritation and discomfort in my genital area, accompanied by redness and frequent episodes of itchiness, burning sensations, and pain. Additionally, I've noticed the appearance of rashes on other parts of my body and I'm also experiencing joint pain.",psoriasis,18
+"I started feeling okay this morning, but on my way home from work, I suddenly got a headache and experienced chest discomfort and lightheadedness, which made it difficult for me to stay focused and drive safely.",hypertension,11
+"I've been experiencing severe pain in my lower back and neck, accompanied by a persistent, irritating cough, and I've noticed a tingling sensation in my arms and legs, which is affecting my balance and causing frequent dizziness.",cervical spondylosis,3
+"I've had severe headaches, a strong urge to vomit, and am extremely bothered by bright lights, which has been making me feel extremely short-tempered and restless.",migraine,15
+I've had a high temperature and developed painful ulcers on my face that are not healing quickly and have become inflamed.,impetigo,12
+"I have a rash with red and inflamed patches on my skin, along with unevenly colored areas that stand out from the rest of my skin tone, and I'm experiencing itchy sensations on my skin.",fungal infection,9
+"I've been experiencing a rash on my face, particularly on my nose and cheek, where I have large, painful sores that become tender to the touch, accompanied by a burning sensation and widespread redness.",impetigo,12
+"I'm extremely short of breath, drenched in sweat, and feeling severely unwell.",pneumonia,17
+"I've been experiencing a persistent stomach ache for nearly a week, which hasn't improved despite taking medication, resulting in nausea, significant appetite loss, and noticeable weakness.",typhoid,19
+"I've been experiencing recurring headaches, along with occasional chest discomfort, lightheadedness, and difficulty maintaining my posture, which has also been affecting my ability to focus and concentrate.",hypertension,11
+"I've been experiencing discomfort in various joints and have observed dry skin flaking off in multiple areas, causing me concern about my overall health.",psoriasis,18
+"I've been experiencing difficulty swallowing, with food often getting lodged in my throat, and as a result, I've been experiencing excessive belching and feeling uncomfortably bloated, accompanied by an unpleasant persistent taste in my mouth.",peptic ulcer disease,16
+"I've been having persistent discomfort in my lower limbs, particularly during physical activity, and my leg veins are visibly enlarged and tender.",varicose veins,21
+"I've been experiencing excessive thirst and appetite, along with a significant lack of energy.",diabetes,7
+"I've been experiencing blood in my urine, along with a mild temperature and a headache. I also have an increased need to urinate and I'm feeling discomfort in the lower back area.",urinary tract infection,20
+"I experience frequent belching and burping, accompanied by chest pain radiating to my arm, jaw, and the back of my neck, and I feel intense pressure and stress in my chest.",gastroesophageal reflux disease,10
+"I'm experiencing severe respiratory distress with profuse sweating, accompanied by intense illness, a congested throat filled with mucus, and a sharp chest pain.",pneumonia,17
+"I'm experiencing severe shortness of breath, accompanied by a persistent and excessive cough, alongside a high fever and overwhelming fatigue.",bronchial asthma,2
+"I've been constantly drinking water and needing to use the bathroom frequently, and I've noticed I'm losing weight and feeling extremely fatigued.",diabetes,7
+"I've been feeling incredibly under the weather lately, with persistent coughing fits and severe nasal congestion, producing excessive mucus that's causing me a lot of discomfort in my chest.",common cold,5
+"I've been experiencing severe skin irritation that's extremely uncomfortable due to intense itching and pain, accompanied by a high fever, a throbbing headache, and overwhelming exhaustion.",chicken pox,4
+"I'm experiencing severe shortness of breath, accompanied by intense discomfort and excessive sweating, along with a congested throat and significant chest pain, coupled with a rapid heart rate and persistent coughing up of dark, thick mucus.",pneumonia,17
+I've had a high temperature for several days and have developed severe ulcers around my nostrils along with widespread skin lesions all over my body.,impetigo,12
+"I've been experiencing severe pelvic pain and frequent, foul-smelling urine that occasionally contains blood, accompanied by episodes of vomiting, persistent headaches, and insomnia.",urinary tract infection,20
+"I've been experiencing severe gastrointestinal distress, including persistent vomiting, diarrhea, and difficulty staying hydrated, accompanied by a high fever, constipation, and a recurring headache over the past few days.",typhoid,19
+"I've been dealing with persistent neck pain, dizziness, and loss of balance, along with a long-standing cough and weakness in my limbs.",cervical spondylosis,3
+"I've been experiencing a lot of irritability and mood swings over the past few days, and I've also started to notice some blurred vision.",migraine,15
+"I've been extremely fatigued and experiencing persistent aching, accompanied by a relentless cough that worsens with each attempt to cough, causing chest discomfort and a sensation of tightness, along with the frequent production of thick, unpleasant mucus.",pneumonia,17
+"I've been experiencing hematuria, accompanied by a sensation of being slightly pyretic and occasionally experiencing nausea during urination.",urinary tract infection,20
+"I occasionally experience hematuria and mild nausea, along with occasional strong-smelling urine and nocturnal episodes of intense sweating.",urinary tract infection,20
+"I've been experiencing blood in my urine, accompanied by nausea whenever I urinate, and intermittent chills.",urinary tract infection,20
+"I've been experiencing severe body aches, intense itching, and excessive sweating, accompanied by a pounding headache, nausea, and episodes of vomiting, along with persistent chills and a high-grade fever that's lasted for some time.",malaria,14
+"My skin has been extremely irritated, causing severe peeling and the appearance of itchy rashes on my arms, which is significantly impacting my daily life.",psoriasis,18
+"I've been experiencing a lot of discomfort from gas and bloating, along with episodes of belching. I've been having severe chest pressure that radiates up to my throat, jaw, and down to my arm, and it feels like my chest is being squeezed tightly.",gastroesophageal reflux disease,10
+"I've been experiencing frequent and intense headaches, a sensation of pressure in my chest, episodes of dizziness, and trouble focusing and staying mentally sharp.",hypertension,11
+"I've been experiencing severe nausea and frequent episodes of wanting to vomit, coupled with a low-grade fever and a headache, making me feel extremely fatigued and weak.",dengue,6
+"I've been feeling unwell for a couple of days, and it's really taken a toll on me - I've got a high temperature, a persistent headache, and I'm feeling extremely fatigued.",chicken pox,4
+"I've been increasing my fluid intake and urinating more frequently, experiencing persistent dryness in my mouth and throat, and feeling an excessive need for food.",diabetes,7
+"I'm experiencing a runny nose and frequent sneezing, accompanied by sore, watery eyes and a headache.",allergy,0
+"I've noticed some small dents or ridges on my fingernails, and I'm experiencing significant pain in my joints. Additionally, I've developed a fine, silvery dusting or scales on my skin, particularly on my upper back area.",psoriasis,18
+"I've been having severe stomach discomfort for several days, it's been really bothering me, and I've also been experiencing difficulty passing stool and frequent episodes of nausea.",typhoid,19
+"I'm experiencing severe pain in my back, neck, and limbs, along with shortness of breath and muscle weakness, which is causing me to feel unsteady and dizzy.",cervical spondylosis,3
+"I've been experiencing a constant runny nose and excessive sneezing, accompanied by sore and watery eyes and a persistent hoarseness, along with a persistent headache.",allergy,0
+"I've been feeling extremely fatigued, my sense of taste has been altered, and my throat feels severely irritated.",allergy,0
+"I've been experiencing muscle weakness, particularly in my neck, along with stiffness, and my joints have been swollen, causing significant discomfort and difficulty moving around, especially when I try to walk.",arthritis,1
+"I've been experiencing frequent episodes of loose and watery bowel movements, accompanied by persistent nausea, loss of appetite, and a low-grade fever. Additionally, I'm experiencing sharp abdominal discomfort.",typhoid,19
+"I've been experiencing severe stiffness in my neck, along with muscle weakness, and have been having trouble moving around without feeling stiff and swollen joints, making walking particularly uncomfortable.",arthritis,1
+"I've been experiencing headaches, nausea, and blurred vision.",migraine,15
+"I've been experiencing persistent pain in my lower back and neck, accompanied by a persistent cough, muscle weakness, dizziness, and difficulty maintaining balance.",cervical spondylosis,3
+"I've been experiencing severe abdominal discomfort and constipation for approximately three days, which has progressively worsened and significantly impacts my daily activities, accompanied by persistent fatigue and weakness.",typhoid,19
+"I've been experiencing severe respiratory distress, including a persistent and productive cough, accompanied by extreme fatigue, and a high temperature, which has left me feeling extremely drained and lethargic.",bronchial asthma,2
+"I've been experiencing vomiting and diarrhea over the past few days, making it difficult to stay hydrated, along with a mild fever, constipation, and a slight headache.",typhoid,19
+"I started feeling okay this morning, but about halfway through my jog, I got a severe headache, sharp chest discomfort, and a really intense feeling of lightheadedness, which has made it really tough for me to stay upright since then.",hypertension,11
+"I've been feeling extremely exhausted, and I have a persistent foul taste in my mouth along with a scratchy throat, while my muscles are constantly burning and aching, and I occasionally experience muscle spasms all over my body.",allergy,0
+"I've had red bumps near my face and neck that began as small, tender spots and have since become more swollen and sore, accompanied by a fever.",impetigo,12
+"I've been experiencing extreme fatigue and my body feels weighed down, accompanied by a severely sore throat and intense, persistent coughing. Additionally, I've been shivering and have a high temperature.",common cold,5
+"I've been experiencing tremors and muscle spasms, along with a reduced ability to smell and taste. I've also been feeling extremely tired and fatigued, and sometimes I get a racing heartbeat and palpitations. Additionally, I've noticed I'm constantly thirsty and need to urinate more often than usual.",diabetes,7
+"I've been experiencing irritated, watery eyes, sinus congestion, and shortness of breath, accompanied by fatigue, swollen lymph nodes, and excessive throat secretions.",common cold,5
+"I've been experiencing intense itching and have developed various skin irritations, including several firm bumps and multiple patches of discolored skin across my body.",fungal infection,9
+"I've been increasing my fluid intake and voiding more frequently, and I've been experiencing persistent dryness in my mouth and throat, accompanied by increased hunger.",diabetes,7
+"I've been experiencing persistent sneezing and coughing over the past few days, accompanied by extreme fatigue and muscle weakness, along with a notably elevated body temperature.",common cold,5
+"I've been experiencing extreme body-wide itching, along with persistent chills, nausea, excessive sweating, and a severe fever.",malaria,14
+"I've been experiencing severe symptoms, including intense vomiting, a high fever, and widespread itching, which has led to jaundice with yellow skin and dark urine, along with persistent abdominal pain.",jaundice,13
+"I've been experiencing severe fatigue, nausea, and weight loss, accompanied by a fever, dark urine, jaundice, and persistent stomach discomfort.",jaundice,13
+"I've been experiencing severe symptoms over the past few days, including nasal congestion and a high temperature, accompanied by persistent coughing and excessive fatigue, making it difficult for me to maintain my appetite.",common cold,5
+"I've been experiencing severe shortness of breath, intense coughing fits, and a high temperature. I've also been consistently producing copious amounts of thick, viscous mucus, and I'm feeling extremely fatigued.",bronchial asthma,2
+"I've been experiencing persistent pain in my lower back and upper neck, accompanied by episodes of dizziness and unsteadiness, along with numbness in my arms and legs.",cervical spondylosis,3
+"I've been experiencing significant discomfort in my joints, particularly in my knees and hips, which has made everyday movement quite challenging due to stiffness.",arthritis,1
+"I've been experiencing a lot of discomfort and pain in my upper and lower back, which is also causing me to feel unsteady and weak, and I've been having episodes of coughing up phlegm.",cervical spondylosis,3
+"I've been experiencing neck stiffness and eye problems, and I've been feeling persistently hungry.",migraine,15
+"I've been experiencing worsening blurry vision, constant fatigue, and occasional episodes of dizziness and lightheadedness.",diabetes,7
+"I've had a widespread skin rash that's been extremely itchy, causing me to scratch nonstop, and it's also developed areas with discoloration, as well as lumps and bumpy, knot-like acne.",fungal infection,9
+"I've got a painful rash on my face, with small blisters around my nose that are leaking a yellowish discharge.",impetigo,12
+"I've been experiencing a persistent and intense hunger, along with stomach discomfort that includes aching and cramping sensations, and severe gas and bloating following meals.",peptic ulcer disease,16
+"I've been experiencing severe joint pain, particularly in my neck and shoulders, which makes it uncomfortable to move and leaves me feeling stiff throughout the day, even affecting my ability to get a good night's sleep.",arthritis,1
+"I've had a persistent cough and cold for several days, accompanied by nasal congestion, sinus blockage, and productive coughing of mucus, which causes chest discomfort upon coughing, and I'm also experiencing anosmia and generalized muscle pain.",common cold,5
+"I have a widespread rash covering my entire body, which appears red and inflamed, particularly on my arms and legs, and I'm experiencing a loss of appetite.",dengue,6
+"I've been experiencing hematuria and have been feeling unwell after urination, accompanied by a fever and general malaise.",urinary tract infection,20
+"I've been feeling extremely unwell over the past few days, experiencing frequent vomiting and a severe fever, along with jaundice and dark-colored urine, which has been accompanied by persistent abdominal pain.",jaundice,13
+"I've been experiencing persistent feelings of sadness and low mood, accompanied by a strong, unpleasant odor in my urine, urinary incontinence, and a dull ache in my kidney area, along with unusual cravings for foods I typically dislike.",urinary tract infection,20
+I've been experiencing shortness of breath for the past few days and my temperature has been elevated along with feeling extremely fatigued.,bronchial asthma,2
+"I've been experiencing a recurring headache with stabbing sensations in my temples over the past couple of days, accompanied by persistent chest discomfort and episodes of lightheadedness.",hypertension,11
+"I've been experiencing severe vomiting and persistent diarrhea for the past week, which has led to significant weight loss, fever, and discomfort, along with a persistent headache and stomach pain.",typhoid,19
+"I've been experiencing severe nausea and vomiting, accompanied by intense itching all over my body, significant weight loss, extreme fatigue, jaundice, fever, and persistent stomach pain.",jaundice,13
+"I've been feeling extremely unwell, experiencing significant weight loss, persistent fever, and debilitating fatigue. My skin has taken on a yellowish hue and my urine has become notably darker, accompanied by severe stomach discomfort.",jaundice,13
+"I've been coughing heavily for the past few days and it's been really tough to breathe, leaving me extremely fatigued, and my coughs have been producing an excessive amount of mucus.",bronchial asthma,2
+"I'm experiencing shortness of breath and excessive sweating, along with a tightness in my chest and a racing heart, and I'm producing thick, discolored mucus when I cough.",pneumonia,17
+"I've been experiencing severe flu-like symptoms, including intense itching, persistent chills, frequent vomiting, and a high fever, accompanied by a throbbing headache, excessive sweating, and debilitating nausea, along with widespread muscle pain.",malaria,14
+"I've had a red, itchy rash with bumps and patches of different skin tone, and also some small, rounded bumps that look like pimples on my skin.",fungal infection,9
+"I've been experiencing unexplained weight loss and difficulty putting on weight, accompanied by stomach pain and discomfort that eases after taking antacids, and I've also noticed a persistent bad taste in my mouth.",peptic ulcer disease,16
+"I've been experiencing persistent coughing, lower back pain, and muscle weakness, especially in my limbs, along with episodes of confusion and dizziness, which are affecting my balance, and I'm also having pain in my neck area.",cervical spondylosis,3
+"I've been experiencing a persistent dry cough and shortness of breath for about a week, which has left me feeling extremely fatigued throughout the day.",bronchial asthma,2
+"I've been experiencing persistent back pain and discomfort, along with a lingering cough, muscle weakness in my arms and legs, and difficulty with balance and equilibrium, and I've also been feeling pain in my neck.",cervical spondylosis,3
+"I've recently noticed a significant weight gain and feel quite overweight, and my hunger levels have been unpredictable, often craving different types of food.",drug reaction,8
+"I have itchy patches on my skin which are red and sometimes peel, causing swelling in my lips and cheeks, and also giving me headaches and watery eyes.",allergy,0
+"I've been experiencing frequent and painful urination, accompanied by cloudy and strongly smelling urine.",urinary tract infection,20
+"I've been experiencing persistent pain in my fingers, wrists, and knees for a couple of weeks, which tends to be a dull ache that worsens with movement, and I've developed some itchy, flaky skin lesions.",psoriasis,18
+"I've developed an itchy rash that's been keeping me awake at night, and it's also made me feel really tired and caused a loss of interest in food.",chicken pox,4
+"I've been experiencing persistent calf pain, particularly when I'm on my feet for extended periods, and I've also noticed my legs becoming increasingly swollen with visible, prominent blood vessels.",varicose veins,21
+"I've been experiencing a severe headache, accompanied by sharp chest discomfort, frequent episodes of dizziness, and difficulty maintaining my balance, which has also affected my ability to concentrate and stay focused.",hypertension,11
+"I've been experiencing a painful and inflamed rash on my face that's producing weeping sores filled with clear fluid, and the condition has been worsening with each passing day.",impetigo,12
+"I've been experiencing severe pain in my lower back, difficulty breathing, and muscle weakness in my entire body, including my upper and lower limbs, which has also caused me to feel dizzy and unsteady, along with neck discomfort.",cervical spondylosis,3
+"I've had a persistent cough and constant sneezing, along with episodes of irregular heartbeats and slow recovery from infections, and occasionally I experience a sore throat that resolves on its own.",diabetes,7
+"I've been experiencing aching muscles and swollen joints, making it uncomfortable to walk and move around.",arthritis,1
+"I've been experiencing a severe, persistent cough, accompanied by extreme fatigue, a high fever, difficulty breathing, and excessive mucous production.",bronchial asthma,2
+"I've been experiencing severe difficulty breathing, accompanied by persistent and forceful coughing, which has been producing a significant amount of thick, stringy mucus, along with feeling extremely fatigued and having a high fever.",bronchial asthma,2
+"I've had some dry, itchy skin with red patches that have a silvery scale on them.",psoriasis,18
+"I've been experiencing severe, persistent coughing, intense chilliness, and overwhelming fatigue, accompanied by a high fever and difficulty breathing, which has led to excessive sweating, significant weakness, and a general feeling of illness, with the added symptom of producing thick, black mucus.",pneumonia,17
+"I've been experiencing severe constipation and worsening abdominal pain over the past few days, impacting my daily routine, accompanied by recurring night sweats and intermittent low-grade fever.",typhoid,19
+"I've been having recurring headaches, along with distorted and blurry vision, feeling an intense craving for food, a stiff and inflexible neck, feelings of sadness and hopelessness, short-tempered outbursts, and problems with my visual perception.",migraine,15
+"I've been experiencing severe shortness of breath and persistent nausea, accompanied by mild abdominal discomfort, which has been causing me a significant amount of distress.",typhoid,19
+"I've noticed red, inflamed patches on my legs along with visible, swollen blood vessels, which is causing me some concern.",varicose veins,21
+"I've been experiencing persistent sneezing and nasal discharge, accompanied by extreme fatigue and a throbbing headache, along with a high temperature.",common cold,5
+"I've been experiencing persistent fatigue and lack of energy, and my sleep quality has been poor, along with the appearance of tiny red lesions on my upper and lower extremities.",dengue,6
+"I've been experiencing persistent stiffness and a feeling of weakness in my neck, which gets worse when I engage in physical activities like running, causing my joints to become even tighter and making walking quite uncomfortable.",arthritis,1
+"I've been experiencing recurring headaches and migraines, along with episodes of insomnia, and I've been experiencing involuntary tremors and chills throughout my body, occasionally feeling dizzy.",drug reaction,8
+"I've been experiencing recurring dizzy spells and feeling lightheaded, along with an increase in the frequency and occurrence of headaches.",hypertension,11
+"I've been experiencing persistent and recurring abdominal pain over the past few days, accompanied by episodes of constipation and nausea, making me feel quite unwell.",typhoid,19
+"I've been experiencing persistent throat discomfort and fatigue, accompanied by dry skin and occasional facial puffiness.",allergy,0
+"I've been experiencing severe impairment in my ability to concentrate and stay mentally sharp, often resulting in forgetfulness and difficulties with maintaining focus and attention.",drug reaction,8
+"I've been experiencing swelling in my legs that's making it difficult to wear my shoes comfortably, and it's causing me to tire easily when I try to run or stand for extended periods.",varicose veins,21
+I've had red patches on my arms and back that are itchy and I've been feeling extremely fatigued lately.,chicken pox,4
+"I have patches of dry, flaky skin that frequently become infected, along with severe joint pain, and I'm starting to notice flaking skin on my knees and elbows.",psoriasis,18
+"I've been experiencing extreme fatigue and muscle soreness, and I'm struggling to get rid of this persistent cough, which becomes exacerbated when I cough, causing a sharp pain in my chest and rapid heartbeat, accompanied by frequent production of thick, reddish-brown mucus.",pneumonia,17
+"I've been experiencing severe shortness of breath, persistent coughing, and an overwhelming sense of fatigue.",bronchial asthma,2
+"I've been feeling itchy skin that sometimes turns into a rash, and I've noticed some discolored patches and recurring nodules on my skin.",fungal infection,9
+"I've been experiencing intense discomfort over the past few days, characterized by a high temperature and widespread eruptions of itchy, red skin lesions across my entire body.",chicken pox,4
+"I've been having a lot of trouble staying focused and paying attention, and I've also been feeling off-balance, having a bad headache, pain in my chest, and feeling lightheaded.",hypertension,11
+"I've been experiencing bloody stools for several days, and I'm feeling quite fatigued.",peptic ulcer disease,16
+"I've been noticing a lot of stiffness and muscle weakness in my neck area, and my joints feel swollen, making everyday movements, like walking, quite uncomfortable and stiff.",arthritis,1
+"I've got red, inflamed patches all over my body that are super itchy and accompanied by a really high fever and intense chills.",dengue,6
+"I've been having a hard time getting food down, it feels like it's getting stuck at the back of my throat and I've been experiencing discomfort after eating.",peptic ulcer disease,16
+"I've been experiencing nasal discharge and a painful throat, along with excessive coughing and a sensation of chest constriction, and I'm feeling extremely fatigued and experiencing generalized discomfort, also noting a complete loss of olfactory sensation.",common cold,5
+"I've been experiencing shortness of breath, accompanied by excessive coughing and overwhelming fatigue, along with a high fever and significant phlegm production.",bronchial asthma,2
+"I've been experiencing severe shortness of breath, accompanied by excessive and persistent coughing, producing abundant amounts of thick, viscous phlegm, and I'm feeling extremely fatigued and lack energy.",bronchial asthma,2
+"I have red sores on my face and near my nose, which are spreading rapidly to my neck and chest.",impetigo,12
+"I've been experiencing intense itching on my arms and legs, causing me significant discomfort at night, which has affected my sleep.",chicken pox,4
+"I've been experiencing severe gastrointestinal discomfort and unease, accompanied by the onset of skin lesions on my extremities, leading to a significant decline in my appetite and energy levels.",chicken pox,4
+"I've been extremely fatigued and struggling to regain my energy, accompanied by a persistent loss of hunger due to frequent bouts of vomiting and nausea, which is further exacerbated by a sharp stomach pain.",typhoid,19
+"I've been experiencing blurred vision and having trouble seeing things clearly, with my eyesight getting worse over time.",migraine,15
+"I've been feeling extremely unsteady, lightheaded, and trembly, and my airway is severely constricted due to a significantly swollen throat, making breathing extremely difficult.",allergy,0
+"I'm experiencing severe shortness of breath, difficulty breathing, and uncontrollable coughing, accompanied by itchy, swollen eyes and widespread facial and body edema.",allergy,0
+"I've been experiencing episodes of a searing, burning sensation in my throat that tends to flare up periodically, particularly after consuming food, and occasionally I'm left with a sour or bitter aftertaste in my mouth, which sometimes leads to feelings of queasiness.",gastroesophageal reflux disease,10
+"I've been experiencing severe pain in my neck and lower back, which has been affecting my overall stability and balance, and I've also noticed a significant decline in my muscle strength, accompanied by frequent coughing episodes.",cervical spondylosis,3
+"I've been experiencing blurred vision that's been progressively worsening, along with persistent fatigue and occasional episodes of dizziness and lightheadedness.",diabetes,7
+"I've been experiencing a high temperature for several days and now developed painful lesions close to my nostrils, making me quite uncomfortable.",impetigo,12
+"I've been experiencing a persistent sour sensation in my mouth that's not related to consuming acidic foods, accompanied by intermittent hiccups and a recurring feeling of a lump or obstruction in my throat.",gastroesophageal reflux disease,10
+"I've been experiencing a persistent dry cough, recurrent infections that don't seem to resolve on their own, and I've noticed episodes of irregular heartbeats.",diabetes,7
+"I've developed a skin rash with redness and intense itchiness that worsens with scratching, resulting in bleeding, along with nail dystrophy characterized by small pits and inflammation.",psoriasis,18
+"I'm experiencing intense heat, labored breathing, excessive sweating, and shakiness, accompanied by extreme fatigue and rapid heartbeat, along with the presence of brown sputum when I cough.",pneumonia,17
+"I've been experiencing a severe, persistent sore throat and feeling extremely fatigued, accompanied by recurring fever and widespread muscle pain, which sometimes causes my entire body to go into spasms.",allergy,0
+"I've been experiencing a rash that leads to skin peeling, which seems to make me more prone to getting sick, and occasionally I'll have episodes where my hands will shake uncontrollably.",drug reaction,8
+"I've been experiencing frequent headaches, discomfort in my chest, episodes of dizziness, and difficulty focusing, which have also made it harder for me to maintain my balance.",hypertension,11
+"I've been experiencing a persistent cough with thick mucus production and chest discomfort for a couple of days, accompanied by anosmia and generalized muscle aches.",common cold,5
+"I've been experiencing persistent urinary frequency, accompanied by a strong, sulfurous urine odor, and lower abdominal pain in the kidney region, which has been ongoing for some time.",urinary tract infection,20
+"I've had skin rashes that peel and cause increased risk of infections, along with involuntary movements in my hands, including finger spasms and occasional shaking episodes.",drug reaction,8
+"I've been experiencing intense body heat, extreme coldness, and repeated episodes of vomiting, accompanied by excessive sweating and a severe headache, along with a strong feeling of nausea and generalized muscle pain.",malaria,14
+"I have a widespread rash that covers my entire body, which is inflamed and extremely itchy, accompanied by tiny blemishes resembling acne and irregular patches with abnormal skin tone.",fungal infection,9
+"I've noticed a fine, powdery coating on my skin, particularly on my lower back and scalp, and when I touch it, tiny scales come off, leaving a smooth surface.",psoriasis,18
+"I've had a red, itchy, scaly rash on my arms, legs, and chest for the past few weeks.",psoriasis,18
+"I've been experiencing a rash on my face, with numerous painful sores around my nose that occasionally discharge a yellowish fluid.",impetigo,12
+"I've been experiencing severe nausea and persistent chest pain that's been bothering me for quite some time, accompanied by intense shivering and overwhelming anxiety.",drug reaction,8
+"I've been experiencing episodes of intense discomfort in my upper abdominal area, accompanied by occasional heartburn, indigestion, and feelings of queasiness.",peptic ulcer disease,16
+"I've been experiencing neck pain and instability, along with numbness in my arms and legs.",cervical spondylosis,3
+"I'm experiencing severe respiratory distress, accompanied by excessive sweating, nausea, and a congested throat, along with sharp chest pain, rapid heartbeat, and a persistent, heavy cough producing large amounts of reddish-colored mucus.",pneumonia,17
+"I've been experiencing a lot of red spots and itchy skin on my arms and legs, along with some unusual-looking skin growths, and I've also noticed some painful bumps that come and go.",fungal infection,9
+"I've been experiencing severe difficulty breathing and persistent coughing, accompanied by the production of thick, sticky phlegm, and I've been feeling extremely fatigued with a high temperature.",bronchial asthma,2
+"My muscles have been feeling extremely weak and my neck area has been experiencing significant tension, especially with swollen joints that cause mobility issues and walking has become extremely uncomfortable due to the pain.",arthritis,1
+"I've been experiencing episodes of dizziness and lightheadedness, which seem to be affecting my ability to focus and concentrate.",hypertension,11
+"I've been experiencing persistent discomfort in my upper and lower back, accompanied by a persistent cough and symptoms of fatigue and lightheadedness.",cervical spondylosis,3
+"I've been experiencing loose, watery stools and frequent bowel movements for a few days, accompanied by nausea, loss of appetite, and a mild fever.",typhoid,19
+"I'm experiencing severe shortness of breath and overall distress, accompanied by excessive sweating, a severely sore throat, and sharp chest pain.",pneumonia,17
+"My neck feels stiff and my muscles are weak, causing my joints to become swollen, making it painful and difficult for me to walk.",arthritis,1
+"I've been experiencing intense thirst and hunger over the past few days, and I've been feeling extremely fatigued at random intervals.",diabetes,7
+"I've been experiencing itchy skin rashes along with a fever, but I'm not sure what's triggering it.",chicken pox,4
+"I've been experiencing a high temperature, accompanied by a severe headache and widespread red rashes that are both itchy and inflamed.",chicken pox,4
+"I've been feeling unwell with a fever and a rash on my face that's inflamed, sore, and has pus-filled blisters.",impetigo,12
+"I've been experiencing difficulty sleeping due to the discomfort and itching from the rash, which is causing skin peeling on my fingers and nail fragility with small cracks.",psoriasis,18
+"I've been experiencing a complete loss of appetite lately, along with severe nausea that's making me feel like I'm going to vomit, and I'm feeling extremely fatigued.",chicken pox,4
+"I've been experiencing a persistent sore throat, accompanied by recurring sneezing fits that are difficult to control, and I've also noticed occasional swelling in my eyes and lips.",allergy,0
+"I've been experiencing persistent weakness, chills, and a lingering cough that's accompanied by sharp chest pain upon coughing, along with palpitations and producing discolored mucus that's a reddish-brown hue.",pneumonia,17
+"I've been feeling really unwell lately, with a severe fever and a persistent headache, and I've also been experiencing sharp stomach pain that's been keeping me from going to work.",typhoid,19
+"I've been having discomfort and inflammation in my lower extremities, particularly when I'm on my feet for an extended period.",varicose veins,21
+I've been experiencing bloody stools for several days and I've been feeling extremely weak and fatigued.,peptic ulcer disease,16
+"I've been experiencing unexplained weight loss, persistent fatigue, jaundice, fever, dark-colored urine, and abdominal discomfort.",jaundice,13
+"I've been experiencing severe hair thinning and a noticeable change in my hair's texture, becoming dry and brittle. Additionally, I've developed itchy scalp and intense dandruff, accompanied by extremely dry skin, which I suspect may be related to the medication I'm currently taking.",drug reaction,8
+"I've been experiencing a persistent bad odor and an acidic taste in my mouth for a while now, and it's been causing me some trouble swallowing due to a burning sensation in my throat.",gastroesophageal reflux disease,10
+"I have a red, swollen, and tender rash on my face that's really painful to touch and handle.",impetigo,12
+"Over the past four days, I've been experiencing a mild temperature, painful urination with blood present, a strong and unpleasant odor, and a headache. Additionally, I'm experiencing an urgent and frequent need to urinate, which I'm unable to control.",urinary tract infection,20
+"I've had intense itching, which has been worsening over the past few days, and I've developed a rash that's getting progressively worse, along with some areas of discoloration and noticeable skin nodules.",fungal infection,9
+"I've been noticing a worsening stiffness and weakness in my neck area over the past few days, which has made it increasingly difficult to move around without experiencing significant discomfort.",arthritis,1
+"I've been experiencing frequent headaches and blurry vision, along with persistent neck pain and increased hunger, which has left me feeling irritable and depressed.",migraine,15
+"I've been experiencing severe symptoms over the past few weeks, including intense itching all over my body, frequent vomiting, significant weight loss, and a persistent fever. Additionally, my skin has developed a yellowish hue, my urine has darkened, and I've been experiencing recurring abdominal pain.",jaundice,13
+"I've been having persistent muscle pain that gets significantly worse with movement, accompanied by frequent headaches and the appearance of small, red spots on my face, neck, and arms.",dengue,6
+"I've been experiencing severe pain in my lower extremities, particularly when I'm on my feet for extended periods, accompanied by redness, inflammation, and itching around the affected veins, along with recurring muscle cramps.",varicose veins,21
+"I'm experiencing severe shortness of breath and a sensation of suffocation, accompanied by intense coughing and production of thick mucus, sharp chest pain, profuse sweating, and an accelerated heart rate.",pneumonia,17
+"I've been experiencing severe shortness of breath and a persistent, productive cough, accompanied by pronounced fatigue and a general feeling of exhaustion.",bronchial asthma,2
+"I've been experiencing extreme thirst and increased hunger, and I'm feeling extremely fatigued.",diabetes,7
+"I've been having severe headaches and dizziness, along with chest pain and difficulty walking and focusing.",hypertension,11
+"I've been experiencing a prolonged cough, nasal congestion, and facial pain, accompanied by phlegm production and discomfort upon coughing, as well as anosmia and generalized muscle soreness.",common cold,5
+"I've been having severe pain in my neck, along with numbness and weakness in my entire lower body, and a recurring cough that won't go away, which has been causing me problems with my balance and making me feel lightheaded.",cervical spondylosis,3
+"I've been experiencing numerous skin irritations and rashes primarily in the folds of my skin, and my existing skin injuries, such as wounds and bruises, take a long time to recover.",diabetes,7
+"I have a severe burning feeling in my throat, particularly after consuming food, and occasionally experience a sour or bitter taste in my mouth that makes me feel nauseous.",gastroesophageal reflux disease,10
+"I'm experiencing severe distress with difficulty breathing, accompanied by a congested throat, excessive sweating, and a racing heart, along with a sharp pain in my chest and persistent coughing, producing blood-tinged phlegm.",pneumonia,17
+"I have patches of skin with bumps that are red, inflamed, and itchy, as well as lumpy bumps and areas of discoloration.",fungal infection,9
+"I've been experiencing a high-grade fever for several days, with progressive worsening, accompanied by intense itching, frequent vomiting, profound weakness, and persistent fatigue, along with a throbbing headache and generalized muscle pain.",malaria,14
+"I experience persistent fatigue, along with recurring fevers, and frequent headaches, in addition to chronic wheezing and respiratory difficulties due to my asthma.",allergy,0
+"I've been experiencing severe nausea and a complete loss of appetite, accompanied by episodes of vomiting, and I've developed some red skin lesions that are causing me significant concern about my overall well-being.",chicken pox,4
+"I've noticed that the veins in my legs have become more prominent and swollen, with the blood vessels becoming more visible than they typically are, and the swelling in my legs has been gradually increasing over time.",varicose veins,21
+"I experience recurring stomach discomfort, which includes burning sensations, along with occasional episodes of heartburn, indigestion, and nausea.",peptic ulcer disease,16
+"I've been experiencing a severe, persistent fever for four days, accompanied by painful headaches, blood in my urine, and a strong, unpleasant odor emanating from my urine, along with an urgent need to urinate.",urinary tract infection,20
+"I've been experiencing difficulty swallowing, a lack of appetite, and early satiety, accompanied by heartburn, nausea, and throat discomfort.",gastroesophageal reflux disease,10
+"I've been experiencing severe headaches for several weeks, which significantly impair my ability to focus. Additionally, I've noticed that my vision has become blurry, and I've been feeling extremely nauseous.",migraine,15
+"I'm experiencing difficulty consuming food, especially feeling like I'm choking on small amounts, and I often feel uncomfortably full after eating a little.",gastroesophageal reflux disease,10
+"I've been experiencing a skin rash that's both itchy and uncomfortable, and I've also noticed some nail changes with small dents appearing on my nails.",psoriasis,18
+"I've been experiencing skin issues, including rashes and irritations, which are mainly concentrated in the folds of my skin, and I've noticed that my wounds, such as cuts and bruises, tend to have a longer recovery time.",diabetes,7
+"I've been noticing that my wounds and cuts take a long time to heal, and I've been experiencing a tingling feeling in my hands, along with numbness in both my hands and feet. Additionally, I've been feeling extremely parched and have been struggling with persistent fatigue.",diabetes,7
+"I've been experiencing a persistent headache that's been intensifying throughout the day, accompanied by recurring chest discomfort and episodes of lightheadedness, which is affecting my ability to focus on tasks.",hypertension,11
+"I've been experiencing difficulty consuming food and liquids, accompanied by nasal discharge and throat discomfort.",allergy,0
+"I've been experiencing stiffness and weakness in my neck muscles for a while, which makes it difficult to engage in physical activities like running because my joints become stiff and uncomfortable.",arthritis,1
+"I have several skin issues, including red, itchy patches and some discolored areas, as well as a few skin bumps that feel like small lumps.",fungal infection,9
+"I've been having severe headaches along with blurry and warped vision and visual disturbances, all of which have been significantly impacting my daily routine and causing me considerable distress.",migraine,15
+"Over the past few days, I've been experiencing shortness of breath, along with a persistent and forceful cough, and I've been feeling a sense of constriction in my chest, which has left me extremely fatigued and lacking in energy.",bronchial asthma,2
+"I've been experiencing persistent discomfort in my neck and lower back, accompanied by episodes of lightheadedness and fatigue.",cervical spondylosis,3
+"I've been experiencing severe back and neck pain, along with persistent coughing and a general feeling of weakness, which has also caused me to feel lightheaded and unstable when trying to stand upright.",cervical spondylosis,3
+"I've been experiencing bloody urine along with a mild temperature and frequent, intense need to urinate, accompanied by recurring headaches and discomfort in my lower back.",urinary tract infection,20
+"I've been experiencing a worsening rash on my skin that's causing itching, and it has multiple patches with varying skin tones, along with several bumps resembling small nodules.",fungal infection,9
+"I've been experiencing a severe, squeezing sensation around my entire head, accompanied by recurring episodes of chest discomfort and lightheadedness.",hypertension,11
+"I'm experiencing severe difficulty breathing, excessive sweating, and a general feeling of being unwell, accompanied by a thick, dark, rust-colored mucus production in my throat, along with chest pain and rapid heartbeat due to a persistent cough.",pneumonia,17
+"I have a severe burning sensation while urinating and experience lower abdominal pain, accompanied by a low-grade fever and overall fatigue.",urinary tract infection,20
+"My legs have become swollen and I can see the blood vessels underneath my skin, especially on the back of my lower legs.",varicose veins,21
+"I've been experiencing a persistent cold, accompanied by excessive sneezing, a painful throat, and an overproduction of nasal and throat mucus. My neck has become slightly inflamed, and swallowing is uncomfortable due to the discomfort.",common cold,5
+"I've noticed purple, swollen veins on my legs, which appear to be protruding, and I experience painful cramps in my legs after engaging in high-intensity activities like running or sprinting.",varicose veins,21
+"I've been experiencing discomfort and difficulty with stability in my neck area, which has also affected my balance.",cervical spondylosis,3
+"I've been feeling extremely fatigued and unwell over the past few days, experiencing a scratchy throat, excessive nasal discharge, and a persistent headache accompanied by neck tenderness.",common cold,5
+"I've been experiencing a lot of gas and discomfort in my chest, which radiates up into my neck, jaw, and arm, causing a feeling of pressure and tightness.",gastroesophageal reflux disease,10
+"I've been experiencing intense itching sensations on my skin, which occasionally develops into a rash, and I've noticed discoloration in certain areas, sometimes accompanied by small nodular bumps.",fungal infection,9
+"I've been experiencing blurred vision and it's been progressively worsening, accompanied by persistent fatigue, frequent dizziness, and a general feeling of lightheadedness.",diabetes,7
+"I've been experiencing severe chest pain and nausea, which has been ongoing for a while, and I'm also feeling extremely unwell and jittery.",drug reaction,8
+"I've been extremely fatigued lately and have a persistent tickling sensation in my throat. Additionally, my skin has been feeling abnormally dry and I occasionally experience puffiness around my eyes.",allergy,0
+"I've been having trouble sleeping due to the itchy and painful rash, which has been bothering me nonstop. Additionally, I've observed some unusual nail changes, with small dents appearing on my nails, and I've been experiencing daily joint pain that I'm struggling to understand.",psoriasis,18
+"I've been experiencing severe pain in my lower back and upper neck area, accompanied by a persistent dry cough and overall fatigue and lightheadedness.",cervical spondylosis,3
+"I've been experiencing severe calf cramps that are progressively worsening, making it difficult for me to walk even short distances without significant discomfort.",varicose veins,21
+I've been experiencing worsening skin irritation on my lower extremities that's making it harder for me to engage in physical activities like jogging.,varicose veins,21
+"I experience persistent wheezing, breathing difficulties, recurrent fevers, frequent headaches, and persistent fatigue associated with my asthma.",allergy,0
+"I've been experiencing severe symptoms, including a high fever, difficulty breathing, excessive sweating, and intense chills, which have left me extremely exhausted.",pneumonia,17
+"I've been experiencing severe joint pain and swelling, which makes it really difficult for me to move around due to the stiffness.",arthritis,1
+"I've been feeling really mentally fuddled and my emotions are all over the place, making everyday activities feel like a struggle due to the mental haze that comes and goes.",diabetes,7
+"I've been urinating excessively and feeling extremely parched, often experiencing episodes of dizziness and confusion, and my vision has significantly deteriorated.",diabetes,7
+"I've been experiencing severe stomach discomfort, accompanied by significant bloating and persistent bowel obstruction, along with a high temperature and episodes of intense shivering.",typhoid,19
+"I've been experiencing worsening stomach discomfort with eating and drinking, accompanied by a decrease in hunger and persistent exhaustion following bowel movements, as well as overall persistent fatigue.",peptic ulcer disease,16
+"I've been experiencing difficulty breathing for a while now, with frequent coughing episodes making it particularly challenging to take deep breaths, which in turn has left me feeling persistently fatigued and lacking energy.",bronchial asthma,2
+"I have a red, itchy rash on my legs, which are becoming increasingly inflamed and uncomfortable due to its rapid spread.",varicose veins,21
+"I've been experiencing lower back pain, along with a persistent dry cough, and I've noticed stiffness in my upper and lower extremities. Additionally, I've been having trouble maintaining my balance and have been experiencing episodes of dizziness, which is also accompanied by discomfort in my neck.",cervical spondylosis,3
+"I'm experiencing shortness of breath, a high fever, profuse sweating, extreme fatigue, and chills, accompanied by a rapid heartbeat and productive cough with brown phlegm.",pneumonia,17
+"I've been experiencing a strange metallic aftertaste in my mouth and my tongue has been feeling unusual, along with pain in my joints and muscles.",drug reaction,8
+"I've been experiencing severe stiffness in my neck and swelling in my joints, which makes it very difficult to move around, especially when walking, and I feel extremely weak overall.",arthritis,1
+"I've been experiencing a persistent ache in my lower stomach area and I'm constantly needing to urinate, which is accompanied by a stinging sensation during urination, and I feel like there's still something left behind after I finish.",urinary tract infection,20
+"I'm having severe pain all over my body, a really bad headache, and I'm constantly throwing up, plus I've broken out in red spots and I'm extremely itchy.",dengue,6
+"I've been experiencing bloody stools for a few weeks, and I've been feeling extremely fatigued and weak, which makes me believe I've lost a significant amount of blood.",peptic ulcer disease,16
+"I've been experiencing prominent and unsightly veins on my lower legs that are quite painful and have become very swollen, causing them to bulge outward from my skin and be visible even under my clothing.",varicose veins,21
+"I have swelling in my lower legs which makes it hard for me to wear my shoes comfortably, and it also causes discomfort when I sit for extended periods.",varicose veins,21
+"I've noticed a powdery, silvery coating on my skin, and my arm and back skin is flaking off, it's really unsettling me.",psoriasis,18
+"I've been experiencing severe upper respiratory symptoms, including profuse nasal discharge, conjunctival inflammation, and a persistent, productive cough, accompanied by a sensation of heaviness in my chest, anosmia, and generalized muscle pain.",common cold,5
+"I've been experiencing persistent fatigue, accompanied by tender lymph nodes, and I'm also having severe discomfort in my eyes, throat, and chest, along with nasal congestion and anosmia, which is making it difficult for me to breathe.",common cold,5
+"I've been experiencing severe symptoms over the past few days, including a high-grade fever, tender lymph nodes, and a persistent headache.",chicken pox,4
+"I've been experiencing a lot of urgency to urinate, but when I do, it's painful and I can only pass a small amount of cloudy, bloody urine that sometimes has a strong odor, and I've also been feeling queasy.",urinary tract infection,20
+"I've been experiencing persistent fatigue and exhaustion, accompanied by a prolonged cough, high fever, difficulty breathing, and excessive mucus production.",bronchial asthma,2
+"I experience stomach discomfort that intensifies when I bend or recline, and it's triggered by consuming spicy or acidic meals, leading to occasional loose bowel movements.",peptic ulcer disease,16
+"I've been experiencing a general feeling of unwellness, along with a high-grade fever, significant weight loss, and jaundice, which has caused my skin and urine to turn yellow, accompanied by persistent abdominal discomfort.",jaundice,13
+"I've been experiencing severe illness with intense vomiting, a high-grade fever, jaundice causing yellow skin discoloration, and darkened urine, accompanied by persistent and painful abdominal discomfort.",jaundice,13
+"I've been experiencing recurring headaches on the left side of my head, which are extremely painful, and I'm also dealing with associated symptoms of nausea, vomiting, and photophobia and phonophobia that haven't been alleviated by over-the-counter pain medication.",migraine,15
+"I've developed a rash with numerous red spots that are quickly spreading across my skin, accompanied by a low-grade fever and occasional evening headaches.",chicken pox,4
+"I've had a high-grade fever for the last three days, accompanied by a severe headache and occipital pain, which has left me feeling extremely fatigued and unable to perform my daily activities.",dengue,6
+"I have large, swollen, and painful veins in my legs that are quite prominent and causing me concern.",varicose veins,21
+"I've been experiencing a lot of gas and discomfort, along with sharp pains in my chest that radiate to my upper back, neck, and down into my arm, making my chest feel tight and anxious.",gastroesophageal reflux disease,10
+"I've been experiencing severe shortness of breath, accompanied by excessive and persistent coughing, along with overwhelming fatigue.",bronchial asthma,2
+"I've been experiencing recurring episodes of severe headaches, accompanied by sharp chest discomfort, and I've noticed a significant loss of balance along with episodes of dizziness, which also seem to be affecting my concentration.",hypertension,11
+"I've had persistent episodes of alternating warmth and chilliness, accompanied by intense itching, a persistent headache, excessive sweating, nausea, and muscle soreness.",malaria,14
+"I've been experiencing severe numbness and tingling sensations in my arms and legs, along with persistent pain in my neck and lower back, which is causing difficulty with balance and triggering episodes of vertigo.",cervical spondylosis,3
+"I've been experiencing severe stomach discomfort due to persistent acid reflux, which is causing nausea and significant stomach pain.",gastroesophageal reflux disease,10
+"I've been experiencing a persistent runny nose, a sore throat, feverish sensations, and generalized body aches for a couple of days.",common cold,5
+"The facial sores on my face are persistently slow to heal and have a higher risk of becoming infected, particularly on my cheeks where they are large, painful, and challenging to manage, and I'm struggling to eliminate them.",impetigo,12
+"I experience breathing difficulties that worsen in outdoor settings, accompanied by sudden facial flushing and excessive sweating.",diabetes,7
+"I've been experiencing severe flu-like symptoms, including a high fever, intense chills, persistent fatigue, a persistent cough, and shortness of breath.",pneumonia,17
+"I've been having a persistent stomach discomfort that's keeping me awake at night, and after going to the bathroom, I feel extremely fatigued and lose my appetite, which is making me anxious all the time.",peptic ulcer disease,16
+"I've been experiencing nasal congestion and throat discomfort, along with a persistent cough and chest pain, and I've noticed a complete loss of olfactory and gustatory function.",allergy,0
+"I have a red, raised rash on my skin with blisters, which is tender to the touch and accompanied by a fever.",impetigo,12
+"I've been experiencing frequent episodes of dizziness and lightheadedness, accompanied by a persistent headache and chest discomfort, which has left me feeling anxious and uncertain about my condition.",hypertension,11
+"I've been extremely unwell for the past few days, experiencing intense fever, shivering episodes, and a severe headache, accompanied by frequent vomiting and excessive sweating, along with intense itching and significant muscle discomfort.",malaria,14
+"I've been experiencing intense heat and chills for a couple of days, accompanied by a widespread, extremely itchy rash covering my entire body.",chicken pox,4
+"I've been experiencing an itchy rash on my skin that's a different color than my normal skin tone, along with some firm bumps and breakouts.",fungal infection,9
+"I've been experiencing severe flu-like symptoms, including intense itching, high fever, and excessive sweating, accompanied by a severe headache, nausea, and widespread muscle aches.",malaria,14
+"I've been experiencing severe stomach discomfort that requires me to take antacids, and I've also noticed significant unintentional weight loss along with an inability to regain it, accompanied by intense mouth pain.",peptic ulcer disease,16
+I have small red bumps on my arms and face that are itchy and causing me a lot of discomfort throughout the day.,chicken pox,4
+"I've been experiencing shortness of breath along with facial and chest puffiness, accompanied by itchy eyes and a persistent dry cough.",allergy,0
+"I've been experiencing shortness of breath and difficulty inhaling deeply, accompanied by a sensation of chest constriction, along with frequent coughing and excessive mucus production.",bronchial asthma,2
+I've been experiencing distorted vision and my eyes have been blurry for the past few days.,migraine,15
+"I've been experiencing severe pain and discomfort in my lower extremities due to varicose veins, which significantly disrupts my nighttime sleep and causes intense cramping during periods of high physical exertion, specifically when sprinting.",varicose veins,21
+"I've developed a rash on my face, starting on my cheeks and nose, and it's now spreading to my neck and chest area, accompanied by a fever.",impetigo,12
+"I've been experiencing extreme fatigue and overall discomfort, accompanied by a persistent cough, severe throat pain, nasal congestion, and significant sinus pressure.",common cold,5
+"I've been experiencing severe discomfort in my lower back and upper body, accompanied by a persistent cough that brings up mucus, along with muscle fatigue and weakness in my arms and legs, and I've also been dealing with stiffness in my neck and episodes of dizziness and loss of balance.",cervical spondylosis,3
+"I'm experiencing severe difficulty breathing, along with an extremely high fever, intense sweating, and chills. My heart rate is accelerated, and I'm feeling extremely fatigued, with an impending need to expel brown-coloured mucus.",pneumonia,17
+"I've been experiencing severe back and neck pain, along with a persistent cough that brings up mucus, and I've been feeling extremely fatigued and lightheaded.",cervical spondylosis,3
+"I've been experiencing severe symptoms over the last few days, characterized by a persistent high fever, accompanied by chills, intense itching, and episodes of vomiting and excessive sweating. Additionally, I've been suffering from a constant headache and muscle pain.",malaria,14
